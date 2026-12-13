@@ -6,7 +6,7 @@
     <description>Igreja Batista Livre Nova Vida</description>
     <link>https://iblnv.github.io/podcast/</link>
     <generator>Portal de áudio IBL Nova Vida</generator>
-    <lastBuildDate>Sun, 13 Dec 2026 21:25:56 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 21:27:03 GMT</lastBuildDate>
     <author>IBL Nova Vida</author>
     <copyright>IBL Nova Vida</copyright>
     <language>pt</language>
@@ -1077,6 +1077,22 @@
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
+      <title>Calendário Litúrgico | Introdução às Parábolas por Pr Jonas Barbosa</title>
+      <description>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 27/04/2025.&lt;/p&gt;
+</description>
+      <link>https://archive.org/details/iblnv-20250427-calendario-liturgico-introducao-as-parabolas-por-p-1709465f</link>
+      <guid isPermaLink="false">1709465f-1bd2-49dc-b6a0-0dfd73232969</guid>
+      <dc:creator>IBL Nova Vida</dc:creator>
+      <pubDate>Sun, 27 Apr 2025 23:36:03 GMT</pubDate>
+      <enclosure url="https://archive.org/download/iblnv-20250427-calendario-liturgico-introducao-as-parabolas-por-p-1709465f/iblnv-20250427-calendario-liturgico-introducao-as-parabolas-por-p-1709465f.mp3" length="36524548" type="audio/mpeg" />
+      <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 27/04/2025.&lt;/p&gt;
+</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:50:04</itunes:duration>
+      <itunes:image href="https://archive.org/download/iblnv-20250427-calendario-liturgico-introducao-as-parabolas-por-p-1709465f/capa.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Domingo de Páscoa Por Jonas P. Barbosa</title>
       <description>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 20/04/2025.&lt;/p&gt;
 </description>
@@ -1924,6 +1940,28 @@ Sermão ministrado no Simpósio - A importância da igreja local em 13/04/2024.
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
+      <title>SIMPÓSIO A IMPORTÂNCIA DA IGREJA LOCAL - A capacitação de um discípulo | Pr. Jonas P. Barbosa</title>
+      <description>&lt;p&gt;Sermão ministrado no Simpósio - A importância da igreja local em 13/04/2024.
+
+&lt;/p&gt;
+</description>
+      <link>https://archive.org/details/iblnv-20240415-simposio-a-importancia-da-igreja-local-a-capacitac-b89ed7f3</link>
+      <guid isPermaLink="false">b89ed7f3-5ad5-4120-9ac3-e4f2b1e643df</guid>
+      <dc:creator>IBL Nova Vida</dc:creator>
+      <pubDate>Mon, 15 Apr 2024 22:08:47 GMT</pubDate>
+      <enclosure url="https://archive.org/download/iblnv-20240415-simposio-a-importancia-da-igreja-local-a-capacitac-b89ed7f3/iblnv-20240415-simposio-a-importancia-da-igreja-local-a-capacitac-b89ed7f3.mp3" length="51475445" type="audio/mpeg" />
+      <itunes:summary>&lt;p&gt;Sermão ministrado no Simpósio - A importância da igreja local em 13/04/2024.
+
+&lt;/p&gt;
+</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:53:02</itunes:duration>
+      <itunes:image href="https://archive.org/download/iblnv-20240415-simposio-a-importancia-da-igreja-local-a-capacitac-b89ed7f3/capa.jpg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>SIMPÓSIO A IMPORTÂNCIA DA IGREJA LOCAL - A formação de um discípulo | Pr. Jeff Fromholz</title>
       <description>&lt;p&gt;
 Sermão ministrado no Simpósio - A importância da igreja local em 13/04/2024.&lt;/p&gt;
@@ -2292,6 +2330,30 @@ SERIE PASTORAL - CENTRALIDADE DA PALAVRA | PR. JONAS BARBOSA
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
+      <title>SERIE PASTORAL - VIDA EM COMUNHÃO | Comunhão</title>
+      <description>&lt;p&gt;
+SERIE PASTORAL - VIDA EM COMUNHÃO | PR. JONAS BARBOSA
+
+&lt;/p&gt;
+</description>
+      <link>https://archive.org/details/iblnv-20231112-serie-pastoral-vida-em-comunhao-comunhao-af514605</link>
+      <guid isPermaLink="false">af514605-ef2f-4bb2-bf29-e9a37c5cb1d4</guid>
+      <dc:creator>IBL Nova Vida</dc:creator>
+      <pubDate>Sun, 12 Nov 2023 18:35:29 GMT</pubDate>
+      <enclosure url="https://archive.org/download/iblnv-20231112-serie-pastoral-vida-em-comunhao-comunhao-af514605/iblnv-20231112-serie-pastoral-vida-em-comunhao-comunhao-af514605.mp3" length="46803384" type="audio/mpeg" />
+      <itunes:summary>&lt;p&gt;
+SERIE PASTORAL - VIDA EM COMUNHÃO | PR. JONAS BARBOSA
+
+&lt;/p&gt;
+</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:52:00</itunes:duration>
+      <itunes:image href="https://archive.org/download/iblnv-20231112-serie-pastoral-vida-em-comunhao-comunhao-af514605/capa.jpg" />
+      <itunes:season>43</itunes:season>
+      <itunes:episode>43</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>SERIE PASTORAL - DIACONIA | O lugar do serviço</title>
       <description>&lt;p&gt;SERIE PASTORAL - DIACONIA | PR. JONAS BARBOSA&lt;/p&gt;
 </description>
@@ -2445,6 +2507,30 @@ Sermão ministrado na Igreja Batista Livre em 15/10/2023
       <itunes:image href="https://archive.org/download/iblnv-20230903-serie-panorama-biblico-profeta-habacuque-pr-jonas-1fd901b0/capa.jpg" />
       <itunes:season>36</itunes:season>
       <itunes:episode>36</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>SÉRIE PANORAMA BÍBLICO - PROFETA JEREMIAS | Mauro Vicente</title>
+      <description>&lt;p&gt;
+&lt;strong&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 27/08/2023.&lt;/strong&gt;
+
+&lt;/p&gt;
+</description>
+      <link>https://archive.org/details/iblnv-20230827-serie-panorama-biblico-profeta-jeremias-mauro-vice-ea34ec32</link>
+      <guid isPermaLink="false">ea34ec32-05ac-4536-8337-facb6b0a573c</guid>
+      <dc:creator>IBL Nova Vida</dc:creator>
+      <pubDate>Sun, 27 Aug 2023 22:50:08 GMT</pubDate>
+      <enclosure url="https://archive.org/download/iblnv-20230827-serie-panorama-biblico-profeta-jeremias-mauro-vice-ea34ec32/iblnv-20230827-serie-panorama-biblico-profeta-jeremias-mauro-vice-ea34ec32.mp3" length="51367152" type="audio/mpeg" />
+      <itunes:summary>&lt;p&gt;
+&lt;strong&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 27/08/2023.&lt;/strong&gt;
+
+&lt;/p&gt;
+</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:53:19</itunes:duration>
+      <itunes:image href="https://archive.org/download/iblnv-20230827-serie-panorama-biblico-profeta-jeremias-mauro-vice-ea34ec32/capa.jpg" />
+      <itunes:season>35</itunes:season>
+      <itunes:episode>35</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -3143,6 +3229,24 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 02/04/2023.
       <itunes:image href="https://archive.org/download/iblnv-20230212-serie-panorama-biblico-isaque-e-a-expiacao-limitad-306b750e/capa.jpg" />
       <itunes:season>6</itunes:season>
       <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>SÉRIE PANORAMA BÍBLICO - Abraão e a graça irresistível em seu chamado | Pr. Jonas Barbosa</title>
+      <description>&lt;p&gt;&lt;strong&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 05/02/2023.&lt;/strong&gt;&lt;/p&gt;
+</description>
+      <link>https://archive.org/details/iblnv-20230205-serie-panorama-biblico-abraao-e-a-graca-irresistiv-11292b31</link>
+      <guid isPermaLink="false">11292b31-8fce-4746-a3c5-ecb859fb39d5</guid>
+      <dc:creator>IBL Nova Vida</dc:creator>
+      <pubDate>Sun, 05 Feb 2023 21:08:30 GMT</pubDate>
+      <enclosure url="https://archive.org/download/iblnv-20230205-serie-panorama-biblico-abraao-e-a-graca-irresistiv-11292b31/iblnv-20230205-serie-panorama-biblico-abraao-e-a-graca-irresistiv-11292b31.mp3" length="71319408" type="audio/mpeg" />
+      <itunes:summary>&lt;p&gt;&lt;strong&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 05/02/2023.&lt;/strong&gt;&lt;/p&gt;
+</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>01:12:55</itunes:duration>
+      <itunes:image href="https://archive.org/download/iblnv-20230205-serie-panorama-biblico-abraao-e-a-graca-irresistiv-11292b31/capa.jpg" />
+      <itunes:season>5</itunes:season>
+      <itunes:episode>5</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
