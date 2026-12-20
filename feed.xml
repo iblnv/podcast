@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
   <channel>
     <atom:link href="https://iblnv.github.io/podcast/feed.xml" rel="self" type="application/rss+xml" />
     <title>IBL Nova Vida</title>
     <description>Igreja Batista Livre Nova Vida</description>
     <link>https://iblnv.github.io/podcast/</link>
     <generator>Portal de áudio IBL Nova Vida</generator>
-    <lastBuildDate>Sun, 20 Dec 2026 10:36:03 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 11:08:43 GMT</lastBuildDate>
     <author>IBL Nova Vida</author>
     <copyright>IBL Nova Vida</copyright>
     <language>pt</language>
@@ -20,6 +20,7 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Religion &amp; Spirituality" />
     <itunes:image href="https://iblnv.github.io/podcast/capa.jpg" />
+    <podcast:guid>db4a64bc-3e4c-5432-9707-133dde134a40</podcast:guid>
     <item>
       <title>O Reino | por Pr Jonas P. Barbosa</title>
       <description>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 13/12/2026&lt;/p&gt;
@@ -28,7 +29,7 @@
       <guid isPermaLink="false">0b72ff7b-717b-40ef-b743-ff2c62476862</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Mon, 14 Dec 2026 11:42:03 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20261214-o-reino-por-pr-jonas-p-barbosa-0b72ff7b/iblnv-20261214-o-reino-por-pr-jonas-p-barbosa-0b72ff7b.mp3" length="44683947" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20261214-o-reino-por-pr-jonas-p-barbosa-0b72ff7b/iblnv-20261214-o-reino-por-pr-jonas-p-barbosa-0b72ff7b.mp3" length="44683947" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 13/12/2026&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -44,7 +45,7 @@
       <guid isPermaLink="false">373c70a1-504e-4377-87b3-1ac1fe58b53e</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Tue, 08 Dec 2026 19:19:01 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20261208-o-rei-por-pb-mauro-oliveira-373c70a1/iblnv-20261208-o-rei-por-pb-mauro-oliveira-373c70a1.mp3" length="39994732" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20261208-o-rei-por-pb-mauro-oliveira-373c70a1/iblnv-20261208-o-rei-por-pb-mauro-oliveira-373c70a1.mp3" length="39994732" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 06/12/2026&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -60,7 +61,7 @@
       <guid isPermaLink="false">fbe88a77-a744-466c-932a-f489ad7b6c55</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Tue, 01 Dec 2026 00:06:54 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20261201-pastorais-iblnv-a-centralidade-da-palavra-por-pr-j-fbe88a77/iblnv-20261201-pastorais-iblnv-a-centralidade-da-palavra-por-pr-j-fbe88a77.mp3" length="71708140" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20261201-pastorais-iblnv-a-centralidade-da-palavra-por-pr-j-fbe88a77/iblnv-20261201-pastorais-iblnv-a-centralidade-da-palavra-por-pr-j-fbe88a77.mp3" length="71708140" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 29/11/2026&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -76,7 +77,7 @@
       <guid isPermaLink="false">56884bb9-5287-4992-9d9a-b2118ff7a18b</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Fri, 27 Nov 2026 00:56:51 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20261127-pastorais-iblnv-comunhao-x-sentimentalismo-por-pr-56884bb9/iblnv-20261127-pastorais-iblnv-comunhao-x-sentimentalismo-por-pr-56884bb9.mp3" length="62981740" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20261127-pastorais-iblnv-comunhao-x-sentimentalismo-por-pr-56884bb9/iblnv-20261127-pastorais-iblnv-comunhao-x-sentimentalismo-por-pr-56884bb9.mp3" length="62981740" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 22/11/2026&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -92,7 +93,7 @@
       <guid isPermaLink="false">cb09643f-509e-40cd-9b0f-c099a58e58b6</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Mon, 09 Nov 2026 22:48:57 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20261109-pastorais-iblnv-quem-somos-por-pr-jonas-barbosa-cb09643f/iblnv-20261109-pastorais-iblnv-quem-somos-por-pr-jonas-barbosa-cb09643f.mp3" length="63320428" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20261109-pastorais-iblnv-quem-somos-por-pr-jonas-barbosa-cb09643f/iblnv-20261109-pastorais-iblnv-quem-somos-por-pr-jonas-barbosa-cb09643f.mp3" length="63320428" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 08/11/2026&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -108,7 +109,7 @@
       <guid isPermaLink="false">b8e1b166-f1ec-409b-bfd2-a9075e6bee98</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Mon, 09 Nov 2026 22:46:11 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20261109-aniversario-iblnv-a-nova-vida-em-cristo-assim-na-t-b8e1b166/iblnv-20261109-aniversario-iblnv-a-nova-vida-em-cristo-assim-na-t-b8e1b166.mp3" length="30423916" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20261109-aniversario-iblnv-a-nova-vida-em-cristo-assim-na-t-b8e1b166/iblnv-20261109-aniversario-iblnv-a-nova-vida-em-cristo-assim-na-t-b8e1b166.mp3" length="30423916" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 01/11/2026&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -124,7 +125,7 @@
       <guid isPermaLink="false">e02c681c-2d4b-402a-989b-e6878c4c0f8e</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Tue, 27 Oct 2026 22:03:56 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20261027-aniversario-iblnv-nossa-esperanca-pertencemos-a-cr-e02c681c/iblnv-20261027-aniversario-iblnv-nossa-esperanca-pertencemos-a-cr-e02c681c.mp3" length="40183084" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20261027-aniversario-iblnv-nossa-esperanca-pertencemos-a-cr-e02c681c/iblnv-20261027-aniversario-iblnv-nossa-esperanca-pertencemos-a-cr-e02c681c.mp3" length="40183084" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 25/10/2026&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -140,7 +141,7 @@
       <guid isPermaLink="false">f559b675-408a-4d31-9b09-af5a51de5205</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Tue, 20 Oct 2026 22:19:30 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20261020-aniversario-iblnv-a-missao-proclamar-as-virtudes-d-f559b675/iblnv-20261020-aniversario-iblnv-a-missao-proclamar-as-virtudes-d-f559b675.mp3" length="37382990" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20261020-aniversario-iblnv-a-missao-proclamar-as-virtudes-d-f559b675/iblnv-20261020-aniversario-iblnv-a-missao-proclamar-as-virtudes-d-f559b675.mp3" length="37382990" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 18/10/2026&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -156,7 +157,7 @@
       <guid isPermaLink="false">3f7254d0-7577-4829-b4dd-97c40b497528</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Tue, 20 Oct 2026 22:15:05 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20261020-aniversario-iblnv-santidade-a-vida-que-glorifica-a-3f7254d0/iblnv-20261020-aniversario-iblnv-santidade-a-vida-que-glorifica-a-3f7254d0.mp3" length="44702956" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20261020-aniversario-iblnv-santidade-a-vida-que-glorifica-a-3f7254d0/iblnv-20261020-aniversario-iblnv-santidade-a-vida-que-glorifica-a-3f7254d0.mp3" length="44702956" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 11/10/2026&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -172,7 +173,7 @@
       <guid isPermaLink="false">89a8076b-fabf-420b-9bee-78e3d52f8174</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Wed, 07 Oct 2026 00:07:57 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20261007-aniversario-iblnv-a-cruz-o-preco-da-igreja-por-pr-89a8076b/iblnv-20261007-aniversario-iblnv-a-cruz-o-preco-da-igreja-por-pr-89a8076b.mp3" length="52125292" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20261007-aniversario-iblnv-a-cruz-o-preco-da-igreja-por-pr-89a8076b/iblnv-20261007-aniversario-iblnv-a-cruz-o-preco-da-igreja-por-pr-89a8076b.mp3" length="52125292" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 04/10/2026&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -188,7 +189,7 @@
       <guid isPermaLink="false">7b85e24d-a9de-4754-ba8e-198e7b42e3ef</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Mon, 14 Sep 2026 21:26:49 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20260914-serie-o-fruto-do-espirito-fidelidade-por-pb-mauro-7b85e24d/iblnv-20260914-serie-o-fruto-do-espirito-fidelidade-por-pb-mauro-7b85e24d.mp3" length="35677036" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20260914-serie-o-fruto-do-espirito-fidelidade-por-pb-mauro-7b85e24d/iblnv-20260914-serie-o-fruto-do-espirito-fidelidade-por-pb-mauro-7b85e24d.mp3" length="35677036" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 13/09/2026&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -204,7 +205,7 @@
       <guid isPermaLink="false">eb2fc2d8-0748-415c-a6bf-7e4836487fa9</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Mon, 07 Sep 2026 14:15:45 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20260907-serie-o-fruto-do-espirito-bondade-por-pr-jonas-p-b-eb2fc2d8/iblnv-20260907-serie-o-fruto-do-espirito-bondade-por-pr-jonas-p-b-eb2fc2d8.mp3" length="56078956" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20260907-serie-o-fruto-do-espirito-bondade-por-pr-jonas-p-b-eb2fc2d8/iblnv-20260907-serie-o-fruto-do-espirito-bondade-por-pr-jonas-p-b-eb2fc2d8.mp3" length="56078956" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 06/09/2026&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -220,7 +221,7 @@
       <guid isPermaLink="false">7155dc58-977d-421a-8a2d-f82eabbbb28a</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Mon, 31 Aug 2026 01:08:31 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20260831-serie-o-fruto-do-espirito-paciencia-por-pr-jonas-p-7155dc58/iblnv-20260831-serie-o-fruto-do-espirito-paciencia-por-pr-jonas-p-7155dc58.mp3" length="63147052" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20260831-serie-o-fruto-do-espirito-paciencia-por-pr-jonas-p-7155dc58/iblnv-20260831-serie-o-fruto-do-espirito-paciencia-por-pr-jonas-p-7155dc58.mp3" length="63147052" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 30/08/2026 &lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -236,7 +237,7 @@
       <guid isPermaLink="false">e57a7d8d-608c-4a8c-9735-48b77be11bc3</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Mon, 24 Aug 2026 22:46:01 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20260824-serie-o-fruto-do-espirito-benignidade-por-pb-mauro-e57a7d8d/iblnv-20260824-serie-o-fruto-do-espirito-benignidade-por-pb-mauro-e57a7d8d.mp3" length="29479852" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20260824-serie-o-fruto-do-espirito-benignidade-por-pb-mauro-e57a7d8d/iblnv-20260824-serie-o-fruto-do-espirito-benignidade-por-pb-mauro-e57a7d8d.mp3" length="29479852" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 23/08/2026&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -252,7 +253,7 @@
       <guid isPermaLink="false">529ee729-2bff-4911-af9b-f076cce2cdd1</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Mon, 17 Aug 2026 23:23:11 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20260817-serie-o-fruto-do-espirito-paz-por-pb-jose-maria-529ee729/iblnv-20260817-serie-o-fruto-do-espirito-paz-por-pb-jose-maria-529ee729.mp3" length="20975788" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20260817-serie-o-fruto-do-espirito-paz-por-pb-jose-maria-529ee729/iblnv-20260817-serie-o-fruto-do-espirito-paz-por-pb-jose-maria-529ee729.mp3" length="20975788" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 16/08/2026&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -268,7 +269,7 @@
       <guid isPermaLink="false">4cefcc3f-6a1a-4663-a9e1-dfb581356c2b</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Thu, 06 Aug 2026 00:56:49 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20260806-serie-o-fruto-do-espirito-amor-por-pr-jonas-p-barb-4cefcc3f/iblnv-20260806-serie-o-fruto-do-espirito-amor-por-pr-jonas-p-barb-4cefcc3f.mp3" length="58698028" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20260806-serie-o-fruto-do-espirito-amor-por-pr-jonas-p-barb-4cefcc3f/iblnv-20260806-serie-o-fruto-do-espirito-amor-por-pr-jonas-p-barb-4cefcc3f.mp3" length="58698028" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 02/08/2026&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -284,7 +285,7 @@
       <guid isPermaLink="false">f7549e95-492d-4232-9196-edda7f3382fd</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Tue, 28 Jul 2026 23:44:06 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20260728-serie-encontros-com-jesus-simao-por-pr-jose-maria-f7549e95/iblnv-20260728-serie-encontros-com-jesus-simao-por-pr-jose-maria-f7549e95.mp3" length="19940140" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20260728-serie-encontros-com-jesus-simao-por-pr-jose-maria-f7549e95/iblnv-20260728-serie-encontros-com-jesus-simao-por-pr-jose-maria-f7549e95.mp3" length="19940140" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 19/07/2026&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -300,7 +301,7 @@
       <guid isPermaLink="false">4c9f8012-2809-4cba-b026-b46ae0dfe6d7</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 12 Jul 2026 23:14:03 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20260712-serie-encontros-com-jesus-bartimeu-por-pr-jonas-p-4c9f8012/iblnv-20260712-serie-encontros-com-jesus-bartimeu-por-pr-jonas-p-4c9f8012.mp3" length="43222060" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20260712-serie-encontros-com-jesus-bartimeu-por-pr-jonas-p-4c9f8012/iblnv-20260712-serie-encontros-com-jesus-bartimeu-por-pr-jonas-p-4c9f8012.mp3" length="43222060" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 12/07/2026&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -316,7 +317,7 @@
       <guid isPermaLink="false">1ff09be4-cc19-454e-ab75-24c1a43451d0</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Mon, 29 Jun 2026 17:11:44 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20260629-serie-encontros-com-jesus-a-mulher-do-fluxo-de-san-1ff09be4/iblnv-20260629-serie-encontros-com-jesus-a-mulher-do-fluxo-de-san-1ff09be4.mp3" length="34434604" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20260629-serie-encontros-com-jesus-a-mulher-do-fluxo-de-san-1ff09be4/iblnv-20260629-serie-encontros-com-jesus-a-mulher-do-fluxo-de-san-1ff09be4.mp3" length="34434604" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 28/06/2026&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -332,7 +333,7 @@
       <guid isPermaLink="false">614da1df-92d4-46e3-9274-bb7b09eb6993</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Mon, 22 Jun 2026 22:59:31 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20260622-serie-encontros-com-jesus-zaqueu-por-pr-jonas-p-ba-614da1df/iblnv-20260622-serie-encontros-com-jesus-zaqueu-por-pr-jonas-p-ba-614da1df.mp3" length="51389740" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20260622-serie-encontros-com-jesus-zaqueu-por-pr-jonas-p-ba-614da1df/iblnv-20260622-serie-encontros-com-jesus-zaqueu-por-pr-jonas-p-ba-614da1df.mp3" length="51389740" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 21/06/2026&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -348,7 +349,7 @@
       <guid isPermaLink="false">c57b320b-d85f-42be-9695-4ed4f0a6c47f</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Mon, 25 May 2026 23:29:48 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20260525-serie-encontros-com-jesus-casamento-por-pr-jonas-p-c57b320b/iblnv-20260525-serie-encontros-com-jesus-casamento-por-pr-jonas-p-c57b320b.mp3" length="40059700" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20260525-serie-encontros-com-jesus-casamento-por-pr-jonas-p-c57b320b/iblnv-20260525-serie-encontros-com-jesus-casamento-por-pr-jonas-p-c57b320b.mp3" length="40059700" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 24/05/2026&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -364,7 +365,7 @@
       <guid isPermaLink="false">b9adc42e-f690-4f39-a2b4-09838e2b5535</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Thu, 21 May 2026 11:26:23 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20260521-serie-encontros-com-jesus-natanael-por-pr-jonas-p-b9adc42e/iblnv-20260521-serie-encontros-com-jesus-natanael-por-pr-jonas-p-b9adc42e.mp3" length="33164620" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20260521-serie-encontros-com-jesus-natanael-por-pr-jonas-p-b9adc42e/iblnv-20260521-serie-encontros-com-jesus-natanael-por-pr-jonas-p-b9adc42e.mp3" length="33164620" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 17/05/2026&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -380,7 +381,7 @@
       <guid isPermaLink="false">170a896e-bf01-4a1f-95a1-c3df43167079</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 03 May 2026 21:02:20 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20260503-serie-os-atributos-de-deus-a-ira-de-deus-por-pr-jo-170a896e/iblnv-20260503-serie-os-atributos-de-deus-a-ira-de-deus-por-pr-jo-170a896e.mp3" length="81150628" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20260503-serie-os-atributos-de-deus-a-ira-de-deus-por-pr-jo-170a896e/iblnv-20260503-serie-os-atributos-de-deus-a-ira-de-deus-por-pr-jo-170a896e.mp3" length="81150628" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 03/05/2026&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -396,7 +397,7 @@
       <guid isPermaLink="false">a7dae231-5937-4fc3-b227-1005be464344</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 26 Apr 2026 19:57:09 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20260426-serie-os-atributos-de-deus-o-amor-de-deus-por-pr-j-a7dae231/iblnv-20260426-serie-os-atributos-de-deus-o-amor-de-deus-por-pr-j-a7dae231.mp3" length="37922932" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20260426-serie-os-atributos-de-deus-o-amor-de-deus-por-pr-j-a7dae231/iblnv-20260426-serie-os-atributos-de-deus-o-amor-de-deus-por-pr-j-a7dae231.mp3" length="37922932" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 26/04/2026&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -412,7 +413,7 @@
       <guid isPermaLink="false">3a1b955c-481e-44ca-94f0-520ada31d781</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sat, 25 Apr 2026 17:08:21 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20260425-serie-os-atributos-de-deus-a-benignidade-de-deus-p-3a1b955c/iblnv-20260425-serie-os-atributos-de-deus-a-benignidade-de-deus-p-3a1b955c.mp3" length="45847588" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20260425-serie-os-atributos-de-deus-a-benignidade-de-deus-p-3a1b955c/iblnv-20260425-serie-os-atributos-de-deus-a-benignidade-de-deus-p-3a1b955c.mp3" length="45847588" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 19/04/2026&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -428,7 +429,7 @@
       <guid isPermaLink="false">5249a21f-072d-428f-996f-3768d75be8db</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sat, 25 Apr 2026 17:06:08 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20260425-serie-os-atributos-de-deus-a-misericordia-de-deus-5249a21f/iblnv-20260425-serie-os-atributos-de-deus-a-misericordia-de-deus-5249a21f.mp3" length="21277900" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20260425-serie-os-atributos-de-deus-a-misericordia-de-deus-5249a21f/iblnv-20260425-serie-os-atributos-de-deus-a-misericordia-de-deus-5249a21f.mp3" length="21277900" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 12/04/2026&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -444,7 +445,7 @@
       <guid isPermaLink="false">d2bfa2e6-74cc-4aea-ac01-507064255e9a</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 05 Apr 2026 19:33:59 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20260405-serie-os-atributos-de-deus-a-graca-de-deus-por-pb-d2bfa2e6/iblnv-20260405-serie-os-atributos-de-deus-a-graca-de-deus-por-pb-d2bfa2e6.mp3" length="35804428" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20260405-serie-os-atributos-de-deus-a-graca-de-deus-por-pb-d2bfa2e6/iblnv-20260405-serie-os-atributos-de-deus-a-graca-de-deus-por-pb-d2bfa2e6.mp3" length="35804428" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 05/04/2026&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -460,7 +461,7 @@
       <guid isPermaLink="false">bbb3ec27-2ff5-4aca-8e75-7d7af5c07d3a</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Fri, 03 Apr 2026 17:30:46 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20260403-serie-os-atributos-de-deus-a-paciencia-de-deus-por-bbb3ec27/iblnv-20260403-serie-os-atributos-de-deus-a-paciencia-de-deus-por-bbb3ec27.mp3" length="26424604" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20260403-serie-os-atributos-de-deus-a-paciencia-de-deus-por-bbb3ec27/iblnv-20260403-serie-os-atributos-de-deus-a-paciencia-de-deus-por-bbb3ec27.mp3" length="26424604" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 29/03/2026&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -476,7 +477,7 @@
       <guid isPermaLink="false">db10cefa-a8fc-4af2-9945-d656f9b156fa</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Fri, 03 Apr 2026 17:29:05 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20260403-serie-os-atributos-de-deus-a-bondade-de-deus-por-p-db10cefa/iblnv-20260403-serie-os-atributos-de-deus-a-bondade-de-deus-por-p-db10cefa.mp3" length="44870164" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20260403-serie-os-atributos-de-deus-a-bondade-de-deus-por-p-db10cefa/iblnv-20260403-serie-os-atributos-de-deus-a-bondade-de-deus-por-p-db10cefa.mp3" length="44870164" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 22/03/2026&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -492,7 +493,7 @@
       <guid isPermaLink="false">90b34a6d-72cd-4edf-bf6e-24a1a934cc5c</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Wed, 11 Mar 2026 23:15:37 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20260311-serie-os-atributos-de-deus-o-poder-de-deus-por-pr-90b34a6d/iblnv-20260311-serie-os-atributos-de-deus-o-poder-de-deus-por-pr-90b34a6d.mp3" length="51170308" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20260311-serie-os-atributos-de-deus-o-poder-de-deus-por-pr-90b34a6d/iblnv-20260311-serie-os-atributos-de-deus-o-poder-de-deus-por-pr-90b34a6d.mp3" length="51170308" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 08/03/2026&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -508,7 +509,7 @@
       <guid isPermaLink="false">45ef75aa-74fd-4a7f-9325-416b4f44f77e</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Tue, 03 Mar 2026 23:21:12 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20260303-serie-os-atributos-de-deus-a-santidade-de-deus-por-45ef75aa/iblnv-20260303-serie-os-atributos-de-deus-a-santidade-de-deus-por-45ef75aa.mp3" length="19458796" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20260303-serie-os-atributos-de-deus-a-santidade-de-deus-por-45ef75aa/iblnv-20260303-serie-os-atributos-de-deus-a-santidade-de-deus-por-45ef75aa.mp3" length="19458796" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Rede 180 em 01/03/2026&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -524,7 +525,7 @@
       <guid isPermaLink="false">cc40ecdf-9abd-4d30-a9e4-71d9795f9ceb</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Mon, 09 Feb 2026 22:32:45 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20260209-serie-os-atributos-de-deus-a-presciencia-de-deus-p-cc40ecdf/iblnv-20260209-serie-os-atributos-de-deus-a-presciencia-de-deus-p-cc40ecdf.mp3" length="43283452" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20260209-serie-os-atributos-de-deus-a-presciencia-de-deus-p-cc40ecdf/iblnv-20260209-serie-os-atributos-de-deus-a-presciencia-de-deus-p-cc40ecdf.mp3" length="43283452" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Rede 180 em 01/02/2026&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -540,7 +541,7 @@
       <guid isPermaLink="false">b19d98c1-abda-42a7-aabb-6248e25ce3c1</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Tue, 27 Jan 2026 23:34:11 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20260127-serie-os-atributos-de-deus-o-conhecimento-de-deus-b19d98c1/iblnv-20260127-serie-os-atributos-de-deus-o-conhecimento-de-deus-b19d98c1.mp3" length="45304204" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20260127-serie-os-atributos-de-deus-o-conhecimento-de-deus-b19d98c1/iblnv-20260127-serie-os-atributos-de-deus-o-conhecimento-de-deus-b19d98c1.mp3" length="45304204" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 25/01/2026&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -556,7 +557,7 @@
       <guid isPermaLink="false">666cf13a-0022-4d91-baf6-49de1de8bbb4</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 04 Jan 2026 19:43:07 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20260104-serie-os-atributos-de-deus-introducao-por-pr-jonas-666cf13a/iblnv-20260104-serie-os-atributos-de-deus-introducao-por-pr-jonas-666cf13a.mp3" length="51145492" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20260104-serie-os-atributos-de-deus-introducao-por-pr-jonas-666cf13a/iblnv-20260104-serie-os-atributos-de-deus-introducao-por-pr-jonas-666cf13a.mp3" length="51145492" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 04/01/2026&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -572,7 +573,7 @@
       <guid isPermaLink="false">cd71a1d4-8b70-43e4-af04-cb50e2f1fbf9</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 21 Dec 2025 20:05:26 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20251221-serie-advento-a-natividade-de-jesus-por-pb-mauro-d-cd71a1d4/iblnv-20251221-serie-advento-a-natividade-de-jesus-por-pb-mauro-d-cd71a1d4.mp3" length="31603756" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20251221-serie-advento-a-natividade-de-jesus-por-pb-mauro-d-cd71a1d4/iblnv-20251221-serie-advento-a-natividade-de-jesus-por-pb-mauro-d-cd71a1d4.mp3" length="31603756" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 21/12/2025&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -588,7 +589,7 @@
       <guid isPermaLink="false">3da5ed3b-9322-44a8-9725-dac03ea5240e</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 21 Dec 2025 19:55:50 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20251221-serie-advento-a-missao-por-pr-jonas-p-barbosa-3da5ed3b/iblnv-20251221-serie-advento-a-missao-por-pr-jonas-p-barbosa-3da5ed3b.mp3" length="27578404" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20251221-serie-advento-a-missao-por-pr-jonas-p-barbosa-3da5ed3b/iblnv-20251221-serie-advento-a-missao-por-pr-jonas-p-barbosa-3da5ed3b.mp3" length="27578404" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 14/12/2025&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -604,7 +605,7 @@
       <guid isPermaLink="false">9ea9db42-781a-48b4-a607-d8f720307dc8</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 07 Dec 2025 16:15:36 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20251207-serie-advento-o-reino-por-pr-jonas-p-barbosa-9ea9db42/iblnv-20251207-serie-advento-o-reino-por-pr-jonas-p-barbosa-9ea9db42.mp3" length="33334540" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20251207-serie-advento-o-reino-por-pr-jonas-p-barbosa-9ea9db42/iblnv-20251207-serie-advento-o-reino-por-pr-jonas-p-barbosa-9ea9db42.mp3" length="33334540" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 07/12/2025&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -620,7 +621,7 @@
       <guid isPermaLink="false">1fdb1354-d45a-4486-8fee-18f19e236c86</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 07 Dec 2025 13:40:19 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20251207-pastorais-da-livre-o-lugar-do-servico-por-pb-jose-1fdb1354/iblnv-20251207-pastorais-da-livre-o-lugar-do-servico-por-pb-jose-1fdb1354.mp3" length="17421460" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20251207-pastorais-da-livre-o-lugar-do-servico-por-pb-jose-1fdb1354/iblnv-20251207-pastorais-da-livre-o-lugar-do-servico-por-pb-jose-1fdb1354.mp3" length="17421460" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 02/11/2025&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -636,7 +637,7 @@
       <guid isPermaLink="false">7e4dbc27-1e16-4256-b95c-487a602226e4</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 07 Dec 2025 13:33:58 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20251207-serie-advento-a-genealogia-de-um-rei-por-pr-jonas-7e4dbc27/iblnv-20251207-serie-advento-a-genealogia-de-um-rei-por-pr-jonas-7e4dbc27.mp3" length="31578364" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20251207-serie-advento-a-genealogia-de-um-rei-por-pr-jonas-7e4dbc27/iblnv-20251207-serie-advento-a-genealogia-de-um-rei-por-pr-jonas-7e4dbc27.mp3" length="31578364" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 30/11/2025&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -652,7 +653,7 @@
       <guid isPermaLink="false">7c474c8c-d7e8-4375-aafb-65d5ff124b3e</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Wed, 26 Nov 2025 00:27:47 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20251126-pastorais-da-livre-a-expressao-da-musica-o-que-can-7c474c8c/iblnv-20251126-pastorais-da-livre-a-expressao-da-musica-o-que-can-7c474c8c.mp3" length="29579908" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20251126-pastorais-da-livre-a-expressao-da-musica-o-que-can-7c474c8c/iblnv-20251126-pastorais-da-livre-a-expressao-da-musica-o-que-can-7c474c8c.mp3" length="29579908" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 23/11/2025&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -668,7 +669,7 @@
       <guid isPermaLink="false">01abd17d-c328-4737-841d-7cdba5424903</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Mon, 17 Nov 2025 23:31:15 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20251117-pastorais-da-livre-o-que-significa-ser-uma-comunid-01abd17d/iblnv-20251117-pastorais-da-livre-o-que-significa-ser-uma-comunid-01abd17d.mp3" length="36885796" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20251117-pastorais-da-livre-o-que-significa-ser-uma-comunid-01abd17d/iblnv-20251117-pastorais-da-livre-o-que-significa-ser-uma-comunid-01abd17d.mp3" length="36885796" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 16/11/2025&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -684,7 +685,7 @@
       <guid isPermaLink="false">215c4a5c-3b62-4b24-a315-ab33c7410a92</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Tue, 11 Nov 2025 21:17:42 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20251111-pastorais-da-livre-comunhao-x-sentimentalismo-por-215c4a5c/iblnv-20251111-pastorais-da-livre-comunhao-x-sentimentalismo-por-215c4a5c.mp3" length="31996276" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20251111-pastorais-da-livre-comunhao-x-sentimentalismo-por-215c4a5c/iblnv-20251111-pastorais-da-livre-comunhao-x-sentimentalismo-por-215c4a5c.mp3" length="31996276" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 09/11/2025&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -700,7 +701,7 @@
       <guid isPermaLink="false">ff9dc891-20fc-4cb1-a6a0-e0bc26e06694</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Wed, 29 Oct 2025 22:31:39 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20251029-pastorais-da-livre-quem-somos-por-pb-mauro-de-oliv-ff9dc891/iblnv-20251029-pastorais-da-livre-quem-somos-por-pb-mauro-de-oliv-ff9dc891.mp3" length="36623356" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20251029-pastorais-da-livre-quem-somos-por-pb-mauro-de-oliv-ff9dc891/iblnv-20251029-pastorais-da-livre-quem-somos-por-pb-mauro-de-oliv-ff9dc891.mp3" length="36623356" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 26/10/2025&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -716,7 +717,7 @@
       <guid isPermaLink="false">4d11eed2-e1e2-4baf-bf21-d1808c164a7e</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Thu, 23 Oct 2025 22:50:52 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20251023-calendario-liturgico-o-que-realmente-e-a-vida-por-4d11eed2/iblnv-20251023-calendario-liturgico-o-que-realmente-e-a-vida-por-4d11eed2.mp3" length="26476156" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20251023-calendario-liturgico-o-que-realmente-e-a-vida-por-4d11eed2/iblnv-20251023-calendario-liturgico-o-que-realmente-e-a-vida-por-4d11eed2.mp3" length="26476156" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 28/09/2025&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -732,7 +733,7 @@
       <guid isPermaLink="false">60558618-c221-4b5e-bb3b-7d53b5648cab</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Wed, 22 Oct 2025 00:51:12 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20251022-calendario-liturgico-qual-e-a-verdadeira-igreja-po-60558618/iblnv-20251022-calendario-liturgico-qual-e-a-verdadeira-igreja-po-60558618.mp3" length="43891780" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20251022-calendario-liturgico-qual-e-a-verdadeira-igreja-po-60558618/iblnv-20251022-calendario-liturgico-qual-e-a-verdadeira-igreja-po-60558618.mp3" length="43891780" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 19/10/2025&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -748,7 +749,7 @@
       <guid isPermaLink="false">b356c457-524b-4759-a4b1-e5872a275f7a</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Thu, 16 Oct 2025 19:28:10 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20251016-calendario-liturgico-o-que-vem-depois-da-morte-por-b356c457/iblnv-20251016-calendario-liturgico-o-que-vem-depois-da-morte-por-b356c457.mp3" length="49887748" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20251016-calendario-liturgico-o-que-vem-depois-da-morte-por-b356c457/iblnv-20251016-calendario-liturgico-o-que-vem-depois-da-morte-por-b356c457.mp3" length="49887748" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 12/10/2025&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -764,7 +765,7 @@
       <guid isPermaLink="false">962fbb48-782b-47a4-8d97-78835b05db9c</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 05 Oct 2025 22:33:30 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20251005-calendario-liturgico-como-ver-satisfeita-minha-mai-962fbb48/iblnv-20251005-calendario-liturgico-como-ver-satisfeita-minha-mai-962fbb48.mp3" length="36229300" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20251005-calendario-liturgico-como-ver-satisfeita-minha-mai-962fbb48/iblnv-20251005-calendario-liturgico-como-ver-satisfeita-minha-mai-962fbb48.mp3" length="36229300" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 05/10/2025&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -780,7 +781,7 @@
       <guid isPermaLink="false">ae016598-724f-4d67-b656-87e72f7aa7f9</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Mon, 22 Sep 2025 22:26:13 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20250922-calendario-liturgico-qual-e-a-verdade-sobre-deus-p-ae016598/iblnv-20250922-calendario-liturgico-qual-e-a-verdade-sobre-deus-p-ae016598.mp3" length="35655988" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20250922-calendario-liturgico-qual-e-a-verdade-sobre-deus-p-ae016598/iblnv-20250922-calendario-liturgico-qual-e-a-verdade-sobre-deus-p-ae016598.mp3" length="35655988" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 21/09/2025&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -796,7 +797,7 @@
       <guid isPermaLink="false">6d596b6f-7160-4c17-8f97-91811d36911e</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Wed, 17 Sep 2025 23:39:50 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20250917-calendario-liturgico-o-que-esta-a-acontecer-com-o-6d596b6f/iblnv-20250917-calendario-liturgico-o-que-esta-a-acontecer-com-o-6d596b6f.mp3" length="47909777" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20250917-calendario-liturgico-o-que-esta-a-acontecer-com-o-6d596b6f/iblnv-20250917-calendario-liturgico-o-que-esta-a-acontecer-com-o-6d596b6f.mp3" length="47909777" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 14/09/2025&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -812,7 +813,7 @@
       <guid isPermaLink="false">a79bd61d-af87-4e92-9af1-0cd95933dd8c</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Tue, 09 Sep 2025 21:45:31 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20250909-calendario-liturgico-eu-sou-o-caminho-a-verdade-e-a79bd61d/iblnv-20250909-calendario-liturgico-eu-sou-o-caminho-a-verdade-e-a79bd61d.mp3" length="33857548" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20250909-calendario-liturgico-eu-sou-o-caminho-a-verdade-e-a79bd61d/iblnv-20250909-calendario-liturgico-eu-sou-o-caminho-a-verdade-e-a79bd61d.mp3" length="33857548" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 31/08/2025.&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -828,7 +829,7 @@
       <guid isPermaLink="false">9d558309-2fcd-4e25-a12a-945f5ea35ef1</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Tue, 09 Sep 2025 21:42:36 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20250909-calendario-liturgico-eu-sou-a-ressureicao-e-a-vida-9d558309/iblnv-20250909-calendario-liturgico-eu-sou-a-ressureicao-e-a-vida-9d558309.mp3" length="41421052" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20250909-calendario-liturgico-eu-sou-a-ressureicao-e-a-vida-9d558309/iblnv-20250909-calendario-liturgico-eu-sou-a-ressureicao-e-a-vida-9d558309.mp3" length="41421052" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 24/08/2025.&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -844,7 +845,7 @@
       <guid isPermaLink="false">2e552c7a-f962-4262-83f0-c4a1d471eb62</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Thu, 21 Aug 2025 00:08:13 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20250821-calendario-liturgico-eu-sou-o-bom-pastor-por-pb-ma-2e552c7a/iblnv-20250821-calendario-liturgico-eu-sou-o-bom-pastor-por-pb-ma-2e552c7a.mp3" length="35020588" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20250821-calendario-liturgico-eu-sou-o-bom-pastor-por-pb-ma-2e552c7a/iblnv-20250821-calendario-liturgico-eu-sou-o-bom-pastor-por-pb-ma-2e552c7a.mp3" length="35020588" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 17/08/2025.&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -860,7 +861,7 @@
       <guid isPermaLink="false">2950f98f-c7aa-42f8-bcc2-6ab33ab3aedf</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Mon, 11 Aug 2025 22:08:03 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20250811-calendario-liturgico-eu-sou-a-porta-das-ovelhas-po-2950f98f/iblnv-20250811-calendario-liturgico-eu-sou-a-porta-das-ovelhas-po-2950f98f.mp3" length="48537916" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20250811-calendario-liturgico-eu-sou-a-porta-das-ovelhas-po-2950f98f/iblnv-20250811-calendario-liturgico-eu-sou-a-porta-das-ovelhas-po-2950f98f.mp3" length="48537916" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 10/08/2025.&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -876,7 +877,7 @@
       <guid isPermaLink="false">19974688-09b3-4678-9e46-b2fe149c28db</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Tue, 05 Aug 2025 23:02:06 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20250805-calendario-liturgico-eu-sou-a-luz-do-mundo-por-pr-19974688/iblnv-20250805-calendario-liturgico-eu-sou-a-luz-do-mundo-por-pr-19974688.mp3" length="32125876" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20250805-calendario-liturgico-eu-sou-a-luz-do-mundo-por-pr-19974688/iblnv-20250805-calendario-liturgico-eu-sou-a-luz-do-mundo-por-pr-19974688.mp3" length="32125876" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 03/08/2025.&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -892,7 +893,7 @@
       <guid isPermaLink="false">85e598d4-1f60-4b50-9e48-b71d482680b0</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Tue, 29 Jul 2025 23:49:46 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20250729-calendario-liturgico-eu-sou-o-pao-da-vida-por-pb-m-85e598d4/iblnv-20250729-calendario-liturgico-eu-sou-o-pao-da-vida-por-pb-m-85e598d4.mp3" length="31496764" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20250729-calendario-liturgico-eu-sou-o-pao-da-vida-por-pb-m-85e598d4/iblnv-20250729-calendario-liturgico-eu-sou-o-pao-da-vida-por-pb-m-85e598d4.mp3" length="31496764" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 27/07/2025.&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -908,7 +909,7 @@
       <guid isPermaLink="false">3e5054d0-426d-4801-8145-507b4280e4c7</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 20 Jul 2025 20:55:06 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20250720-calendario-liturgico-eu-sou-o-messias-por-pb-mauro-3e5054d0/iblnv-20250720-calendario-liturgico-eu-sou-o-messias-por-pb-mauro-3e5054d0.mp3" length="51485596" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20250720-calendario-liturgico-eu-sou-o-messias-por-pb-mauro-3e5054d0/iblnv-20250720-calendario-liturgico-eu-sou-o-messias-por-pb-mauro-3e5054d0.mp3" length="51485596" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 20/07/2025.&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -924,7 +925,7 @@
       <guid isPermaLink="false">96efadc4-88dd-4162-95c1-0d38faee8e85</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Thu, 17 Jul 2025 13:41:59 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20250717-calendario-liturgico-o-camelo-e-a-agulha-por-pr-jo-96efadc4/iblnv-20250717-calendario-liturgico-o-camelo-e-a-agulha-por-pr-jo-96efadc4.mp3" length="47733268" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20250717-calendario-liturgico-o-camelo-e-a-agulha-por-pr-jo-96efadc4/iblnv-20250717-calendario-liturgico-o-camelo-e-a-agulha-por-pr-jo-96efadc4.mp3" length="47733268" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 13/07/2025.&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -940,7 +941,7 @@
       <guid isPermaLink="false">0eed543a-4336-4cd0-8ec5-b832a7d6b733</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Wed, 09 Jul 2025 20:03:26 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20250709-calendario-liturgico-o-fariseu-e-o-publicano-por-p-0eed543a/iblnv-20250709-calendario-liturgico-o-fariseu-e-o-publicano-por-p-0eed543a.mp3" length="43988212" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20250709-calendario-liturgico-o-fariseu-e-o-publicano-por-p-0eed543a/iblnv-20250709-calendario-liturgico-o-fariseu-e-o-publicano-por-p-0eed543a.mp3" length="43988212" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 06/07/2025.&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -956,7 +957,7 @@
       <guid isPermaLink="false">1b369433-26ae-4f7b-a5a2-0283ec38b82b</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Wed, 02 Jul 2025 22:12:27 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20250702-calendario-liturgico-o-juiz-e-a-viuva-por-pb-mauro-1b369433/iblnv-20250702-calendario-liturgico-o-juiz-e-a-viuva-por-pb-mauro-1b369433.mp3" length="40427860" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20250702-calendario-liturgico-o-juiz-e-a-viuva-por-pb-mauro-1b369433/iblnv-20250702-calendario-liturgico-o-juiz-e-a-viuva-por-pb-mauro-1b369433.mp3" length="40427860" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 29/06/2025.&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -972,7 +973,7 @@
       <guid isPermaLink="false">b1d66698-891a-4ae8-8e6b-17de491c6f19</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Tue, 24 Jun 2025 21:29:38 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20250624-calendario-liturgico-o-servo-obediente-por-pr-wash-b1d66698/iblnv-20250624-calendario-liturgico-o-servo-obediente-por-pr-wash-b1d66698.mp3" length="45144052" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20250624-calendario-liturgico-o-servo-obediente-por-pr-wash-b1d66698/iblnv-20250624-calendario-liturgico-o-servo-obediente-por-pr-wash-b1d66698.mp3" length="45144052" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 22/06/2025.&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -988,7 +989,7 @@
       <guid isPermaLink="false">533bc73f-71bc-4ed8-bdd9-bf6d3bb75e3a</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 15 Jun 2025 22:04:12 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20250615-calendario-liturgico-a-ovelha-a-dracma-e-os-dois-f-533bc73f/iblnv-20250615-calendario-liturgico-a-ovelha-a-dracma-e-os-dois-f-533bc73f.mp3" length="49366108" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20250615-calendario-liturgico-a-ovelha-a-dracma-e-os-dois-f-533bc73f/iblnv-20250615-calendario-liturgico-a-ovelha-a-dracma-e-os-dois-f-533bc73f.mp3" length="49366108" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 15/06/2025.&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -1004,7 +1005,7 @@
       <guid isPermaLink="false">d9802e3d-d913-49f1-81b1-274d338b9ebf</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Mon, 09 Jun 2025 13:18:31 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20250609-calendario-liturgico-o-grande-banquete-por-pr-jona-d9802e3d/iblnv-20250609-calendario-liturgico-o-grande-banquete-por-pr-jona-d9802e3d.mp3" length="72951844" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20250609-calendario-liturgico-o-grande-banquete-por-pr-jona-d9802e3d/iblnv-20250609-calendario-liturgico-o-grande-banquete-por-pr-jona-d9802e3d.mp3" length="72951844" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 08/06/2025.&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -1020,7 +1021,7 @@
       <guid isPermaLink="false">6c8bd73e-6ba8-4777-8050-d1f22f079016</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 01 Jun 2025 21:41:12 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20250601-calendario-liturgico-pilatos-a-torre-e-a-figueira-6c8bd73e/iblnv-20250601-calendario-liturgico-pilatos-a-torre-e-a-figueira-6c8bd73e.mp3" length="49551796" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20250601-calendario-liturgico-pilatos-a-torre-e-a-figueira-6c8bd73e/iblnv-20250601-calendario-liturgico-pilatos-a-torre-e-a-figueira-6c8bd73e.mp3" length="49551796" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 01/06/2025.&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -1036,7 +1037,7 @@
       <guid isPermaLink="false">86c3aae6-d72c-48c0-ae7f-737397a8e664</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Tue, 27 May 2025 23:14:54 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20250527-calendario-liturgico-o-rico-insensato-por-pb-mauro-86c3aae6/iblnv-20250527-calendario-liturgico-o-rico-insensato-por-pb-mauro-86c3aae6.mp3" length="45529252" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20250527-calendario-liturgico-o-rico-insensato-por-pb-mauro-86c3aae6/iblnv-20250527-calendario-liturgico-o-rico-insensato-por-pb-mauro-86c3aae6.mp3" length="45529252" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 25/05/2025.&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -1052,7 +1053,7 @@
       <guid isPermaLink="false">4d087291-ca24-4aff-ac0a-5ae66a8f5d8b</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Mon, 19 May 2025 23:26:28 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20250519-calendario-liturgico-quem-e-o-meu-proximo-por-pr-j-4d087291/iblnv-20250519-calendario-liturgico-quem-e-o-meu-proximo-por-pr-j-4d087291.mp3" length="46019788" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20250519-calendario-liturgico-quem-e-o-meu-proximo-por-pr-j-4d087291/iblnv-20250519-calendario-liturgico-quem-e-o-meu-proximo-por-pr-j-4d087291.mp3" length="46019788" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 1805/2025.&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -1068,7 +1069,7 @@
       <guid isPermaLink="false">0871c6bf-8605-4e99-9428-8ca757e61b5e</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 11 May 2025 21:34:50 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20250511-calendario-liturgico-a-raposa-o-funeral-e-o-arado-0871c6bf/iblnv-20250511-calendario-liturgico-a-raposa-o-funeral-e-o-arado-0871c6bf.mp3" length="42631468" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20250511-calendario-liturgico-a-raposa-o-funeral-e-o-arado-0871c6bf/iblnv-20250511-calendario-liturgico-a-raposa-o-funeral-e-o-arado-0871c6bf.mp3" length="42631468" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 11/05/2025.&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -1084,7 +1085,7 @@
       <guid isPermaLink="false">c1961816-f7ef-499d-8ce8-ac437565c096</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Mon, 05 May 2025 22:20:49 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20250505-calendario-liturgico-os-dois-devedores-por-pb-jose-c1961816/iblnv-20250505-calendario-liturgico-os-dois-devedores-por-pb-jose-c1961816.mp3" length="16887916" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20250505-calendario-liturgico-os-dois-devedores-por-pb-jose-c1961816/iblnv-20250505-calendario-liturgico-os-dois-devedores-por-pb-jose-c1961816.mp3" length="16887916" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 04/05/2025.&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -1100,7 +1101,7 @@
       <guid isPermaLink="false">1709465f-1bd2-49dc-b6a0-0dfd73232969</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 27 Apr 2025 23:36:03 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20250427-calendario-liturgico-introducao-as-parabolas-por-p-1709465f/iblnv-20250427-calendario-liturgico-introducao-as-parabolas-por-p-1709465f.mp3" length="36524548" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20250427-calendario-liturgico-introducao-as-parabolas-por-p-1709465f/iblnv-20250427-calendario-liturgico-introducao-as-parabolas-por-p-1709465f.mp3" length="36524548" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 27/04/2025.&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -1116,7 +1117,7 @@
       <guid isPermaLink="false">cd43fb80-7c40-46a8-a9ac-d9923091ab24</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Mon, 21 Apr 2025 22:36:07 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20250421-domingo-de-pascoa-por-jonas-p-barbosa-cd43fb80/iblnv-20250421-domingo-de-pascoa-por-jonas-p-barbosa-cd43fb80.mp3" length="67418692" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20250421-domingo-de-pascoa-por-jonas-p-barbosa-cd43fb80/iblnv-20250421-domingo-de-pascoa-por-jonas-p-barbosa-cd43fb80.mp3" length="67418692" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 20/04/2025.&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -1132,7 +1133,7 @@
       <guid isPermaLink="false">02603229-2002-4999-bc70-7fb5b219abc8</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Mon, 07 Apr 2025 17:57:24 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20250407-calendario-liturgico-7-pecados-capitais-luxuria-po-02603229/iblnv-20250407-calendario-liturgico-7-pecados-capitais-luxuria-po-02603229.mp3" length="28698460" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20250407-calendario-liturgico-7-pecados-capitais-luxuria-po-02603229/iblnv-20250407-calendario-liturgico-7-pecados-capitais-luxuria-po-02603229.mp3" length="28698460" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 06/04/2025.&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -1148,7 +1149,7 @@
       <guid isPermaLink="false">f93f134f-7823-43f6-b5ed-49865c9e6045</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 30 Mar 2025 22:14:19 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20250330-calendario-liturgico-7-pecados-capitais-gula-por-p-f93f134f/iblnv-20250330-calendario-liturgico-7-pecados-capitais-gula-por-p-f93f134f.mp3" length="43526740" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20250330-calendario-liturgico-7-pecados-capitais-gula-por-p-f93f134f/iblnv-20250330-calendario-liturgico-7-pecados-capitais-gula-por-p-f93f134f.mp3" length="43526740" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 30/03/2025.&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -1164,7 +1165,7 @@
       <guid isPermaLink="false">6db94343-3f4e-477a-9e4d-a9a35bfcc667</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sat, 29 Mar 2025 16:25:38 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20250329-calendario-liturgico-a-preguica-por-pr-jonas-barbo-6db94343/iblnv-20250329-calendario-liturgico-a-preguica-por-pr-jonas-barbo-6db94343.mp3" length="76102636" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20250329-calendario-liturgico-a-preguica-por-pr-jonas-barbo-6db94343/iblnv-20250329-calendario-liturgico-a-preguica-por-pr-jonas-barbo-6db94343.mp3" length="76102636" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 23/03/2025.&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -1180,7 +1181,7 @@
       <guid isPermaLink="false">fb23a4f9-1519-44c8-a66e-310d8f23a99d</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sat, 15 Mar 2025 17:31:40 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20250315-calendario-liturgico-orgulho-e-avareza-humildade-e-fb23a4f9/iblnv-20250315-calendario-liturgico-orgulho-e-avareza-humildade-e-fb23a4f9.mp3" length="55326076" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20250315-calendario-liturgico-orgulho-e-avareza-humildade-e-fb23a4f9/iblnv-20250315-calendario-liturgico-orgulho-e-avareza-humildade-e-fb23a4f9.mp3" length="55326076" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 09/03/2025.&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -1196,7 +1197,7 @@
       <guid isPermaLink="false">710a39f6-da3a-48d2-8218-90ebe06286fe</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 09 Mar 2025 01:06:55 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20250309-evangelho-na-vida-justica-um-povo-para-os-outros-p-710a39f6/iblnv-20250309-evangelho-na-vida-justica-um-povo-para-os-outros-p-710a39f6.mp3" length="47380204" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20250309-evangelho-na-vida-justica-um-povo-para-os-outros-p-710a39f6/iblnv-20250309-evangelho-na-vida-justica-um-povo-para-os-outros-p-710a39f6.mp3" length="47380204" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado no acampamento das igrejas em março de 2025.&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -1212,7 +1213,7 @@
       <guid isPermaLink="false">2e3eea17-6e6e-4206-9eb2-a79427deaabb</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Tue, 04 Mar 2025 23:24:58 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20250304-evangelho-na-vida-testemunho-uma-cidade-alternativ-2e3eea17/iblnv-20250304-evangelho-na-vida-testemunho-uma-cidade-alternativ-2e3eea17.mp3" length="34973284" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20250304-evangelho-na-vida-testemunho-uma-cidade-alternativ-2e3eea17/iblnv-20250304-evangelho-na-vida-testemunho-uma-cidade-alternativ-2e3eea17.mp3" length="34973284" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado no acampamento das igrejas em março de 2025&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -1228,7 +1229,7 @@
       <guid isPermaLink="false">aa851a9b-ba3d-4b76-8ee5-834305111baf</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Tue, 04 Mar 2025 23:22:29 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20250304-evangelho-na-vida-comunidade-o-contexto-para-a-mud-aa851a9b/iblnv-20250304-evangelho-na-vida-comunidade-o-contexto-para-a-mud-aa851a9b.mp3" length="72869740" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20250304-evangelho-na-vida-comunidade-o-contexto-para-a-mud-aa851a9b/iblnv-20250304-evangelho-na-vida-comunidade-o-contexto-para-a-mud-aa851a9b.mp3" length="72869740" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado no acampamento das igrejas em março de 2025&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -1244,7 +1245,7 @@
       <guid isPermaLink="false">07e74db5-928a-44bb-b319-eb0252d42a02</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Tue, 04 Mar 2025 23:20:13 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20250304-evangelho-na-vida-idolatria-o-pecado-por-tras-do-p-07e74db5/iblnv-20250304-evangelho-na-vida-idolatria-o-pecado-por-tras-do-p-07e74db5.mp3" length="70275052" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20250304-evangelho-na-vida-idolatria-o-pecado-por-tras-do-p-07e74db5/iblnv-20250304-evangelho-na-vida-idolatria-o-pecado-por-tras-do-p-07e74db5.mp3" length="70275052" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado no acampamento das igrejas em março de 2025&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -1260,7 +1261,7 @@
       <guid isPermaLink="false">db73219f-d024-458e-83a5-ba559ed46a65</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Fri, 28 Feb 2025 10:59:03 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20250228-calendario-liturgico-sermao-do-discipulado-por-jon-db73219f/iblnv-20250228-calendario-liturgico-sermao-do-discipulado-por-jon-db73219f.mp3" length="34664116" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20250228-calendario-liturgico-sermao-do-discipulado-por-jon-db73219f/iblnv-20250228-calendario-liturgico-sermao-do-discipulado-por-jon-db73219f.mp3" length="34664116" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 23/02/2025.&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -1276,7 +1277,7 @@
       <guid isPermaLink="false">7b27fe23-d68b-4bbf-86d5-ff6c27b71c2c</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Tue, 18 Feb 2025 10:08:15 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20250218-calendario-liturgico-sermao-aos-doze-por-jonas-p-b-7b27fe23/iblnv-20250218-calendario-liturgico-sermao-aos-doze-por-jonas-p-b-7b27fe23.mp3" length="76270636" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20250218-calendario-liturgico-sermao-aos-doze-por-jonas-p-b-7b27fe23/iblnv-20250218-calendario-liturgico-sermao-aos-doze-por-jonas-p-b-7b27fe23.mp3" length="76270636" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 16/02/2025.&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -1292,7 +1293,7 @@
       <guid isPermaLink="false">b3158376-14bf-42d9-87b0-3ea4b534459d</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Fri, 07 Feb 2025 22:49:11 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20250207-calendario-liturgico-introducao-ao-sermao-do-monte-b3158376/iblnv-20250207-calendario-liturgico-introducao-ao-sermao-do-monte-b3158376.mp3" length="49364836" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20250207-calendario-liturgico-introducao-ao-sermao-do-monte-b3158376/iblnv-20250207-calendario-liturgico-introducao-ao-sermao-do-monte-b3158376.mp3" length="49364836" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 02/02/2025&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -1310,7 +1311,7 @@
       <guid isPermaLink="false">3191e367-bb88-414f-9470-6190f67fd472</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sat, 01 Feb 2025 10:32:36 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20250201-calendario-liturgico-a-escolha-dos-doze-por-jonas-3191e367/iblnv-20250201-calendario-liturgico-a-escolha-dos-doze-por-jonas-3191e367.mp3" length="42502372" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20250201-calendario-liturgico-a-escolha-dos-doze-por-jonas-3191e367/iblnv-20250201-calendario-liturgico-a-escolha-dos-doze-por-jonas-3191e367.mp3" length="42502372" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 26/01/2025.
 
 &lt;/p&gt;
@@ -1330,7 +1331,7 @@
       <guid isPermaLink="false">11a4d0ca-1f86-435e-8444-00c29052ccc3</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Tue, 21 Jan 2025 22:56:19 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20250121-calendario-liturgico-a-tentacao-de-jesus-por-jonas-11a4d0ca/iblnv-20250121-calendario-liturgico-a-tentacao-de-jesus-por-jonas-11a4d0ca.mp3" length="52719487" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20250121-calendario-liturgico-a-tentacao-de-jesus-por-jonas-11a4d0ca/iblnv-20250121-calendario-liturgico-a-tentacao-de-jesus-por-jonas-11a4d0ca.mp3" length="52719487" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 19/01/2025.&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -1347,7 +1348,7 @@
       <guid isPermaLink="false">c732d3b7-5f43-43f7-b050-5554791c583a</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Mon, 13 Jan 2025 17:31:58 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20250113-calendario-liturgico-o-batismo-de-jesus-por-jonas-c732d3b7/iblnv-20250113-calendario-liturgico-o-batismo-de-jesus-por-jonas-c732d3b7.mp3" length="38814581" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20250113-calendario-liturgico-o-batismo-de-jesus-por-jonas-c732d3b7/iblnv-20250113-calendario-liturgico-o-batismo-de-jesus-por-jonas-c732d3b7.mp3" length="38814581" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 12/01/2025.&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -1365,7 +1366,7 @@
       <guid isPermaLink="false">3f6dd687-0464-4cdc-ad48-60c8d3827c6e</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 05 Jan 2025 23:38:40 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20250105-calendario-liturgico-a-infancia-de-jesus-por-jonas-3f6dd687/iblnv-20250105-calendario-liturgico-a-infancia-de-jesus-por-jonas-3f6dd687.mp3" length="40461772" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20250105-calendario-liturgico-a-infancia-de-jesus-por-jonas-3f6dd687/iblnv-20250105-calendario-liturgico-a-infancia-de-jesus-por-jonas-3f6dd687.mp3" length="40461772" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 05/01/2025&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -1383,7 +1384,7 @@
       <guid isPermaLink="false">6e107b84-fff8-4af3-a40a-71a42e4bc21b</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Wed, 25 Dec 2024 14:10:14 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20241225-o-rei-o-reino-e-a-missao-a-missao-por-jonas-p-barb-6e107b84/iblnv-20241225-o-rei-o-reino-e-a-missao-a-missao-por-jonas-p-barb-6e107b84.mp3" length="39004516" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20241225-o-rei-o-reino-e-a-missao-a-missao-por-jonas-p-barb-6e107b84/iblnv-20241225-o-rei-o-reino-e-a-missao-a-missao-por-jonas-p-barb-6e107b84.mp3" length="39004516" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 22/12/2024&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -1399,7 +1400,7 @@
       <guid isPermaLink="false">e1b2cfc4-b383-4da6-aa3c-a1d5a37c80be</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Wed, 25 Dec 2024 14:07:29 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20241225-o-rei-o-reino-e-a-missao-o-reino-por-elias-sousa-e1b2cfc4/iblnv-20241225-o-rei-o-reino-e-a-missao-o-reino-por-elias-sousa-e1b2cfc4.mp3" length="34783252" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20241225-o-rei-o-reino-e-a-missao-o-reino-por-elias-sousa-e1b2cfc4/iblnv-20241225-o-rei-o-reino-e-a-missao-o-reino-por-elias-sousa-e1b2cfc4.mp3" length="34783252" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 15/12/2024&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -1417,7 +1418,7 @@
       <guid isPermaLink="false">b7c4ce3e-4e06-446d-8791-e7d90aad7caa</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Mon, 09 Dec 2024 15:37:29 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20241209-o-rei-o-reino-e-a-missao-o-rei-por-mauro-de-olivei-b7c4ce3e/iblnv-20241209-o-rei-o-reino-e-a-missao-o-rei-por-mauro-de-olivei-b7c4ce3e.mp3" length="34477420" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20241209-o-rei-o-reino-e-a-missao-o-rei-por-mauro-de-olivei-b7c4ce3e/iblnv-20241209-o-rei-o-reino-e-a-missao-o-rei-por-mauro-de-olivei-b7c4ce3e.mp3" length="34477420" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 08/12/2024
 
 &lt;/p&gt;
@@ -1436,7 +1437,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 01/12/2024&lt;/p&gt;
       <guid isPermaLink="false">128e5195-5f23-4680-8653-98a517412f6b</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Mon, 02 Dec 2024 15:55:58 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20241202-pastorais-da-iblnv-comunhao-x-sentimentalismo-por-128e5195/iblnv-20241202-pastorais-da-iblnv-comunhao-x-sentimentalismo-por-128e5195.mp3" length="54403444" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20241202-pastorais-da-iblnv-comunhao-x-sentimentalismo-por-128e5195/iblnv-20241202-pastorais-da-iblnv-comunhao-x-sentimentalismo-por-128e5195.mp3" length="54403444" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;
 Sermão ministrado na Igreja Batista Livre Nova Vida em 01/12/2024&lt;/p&gt;
 </itunes:summary>
@@ -1455,7 +1456,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 01/12/2024&lt;/p&gt;
       <guid isPermaLink="false">1640ba09-530c-4c7c-a5e9-c264f0583a56</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Mon, 25 Nov 2024 15:44:45 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20241125-pastorais-da-iblnv-a-centralidade-da-palavra-por-j-1640ba09/iblnv-20241125-pastorais-da-iblnv-a-centralidade-da-palavra-por-j-1640ba09.mp3" length="54829108" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20241125-pastorais-da-iblnv-a-centralidade-da-palavra-por-j-1640ba09/iblnv-20241125-pastorais-da-iblnv-a-centralidade-da-palavra-por-j-1640ba09.mp3" length="54829108" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 24/11/2024
 
 &lt;/p&gt;
@@ -1474,7 +1475,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 17/11/2024&lt;/p&gt;
       <guid isPermaLink="false">d3d1e629-6d4d-406a-9d4f-e31d46a423ab</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Mon, 18 Nov 2024 16:03:35 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20241118-pastorais-da-iblnv-o-lugar-do-servico-por-mauro-de-d3d1e629/iblnv-20241118-pastorais-da-iblnv-o-lugar-do-servico-por-mauro-de-d3d1e629.mp3" length="49496236" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20241118-pastorais-da-iblnv-o-lugar-do-servico-por-mauro-de-d3d1e629/iblnv-20241118-pastorais-da-iblnv-o-lugar-do-servico-por-mauro-de-d3d1e629.mp3" length="49496236" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;
 Sermão ministrado na Igreja Batista Livre Nova Vida em 17/11/2024&lt;/p&gt;
 </itunes:summary>
@@ -1491,7 +1492,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 17/11/2024&lt;/p&gt;
       <guid isPermaLink="false">d9e29bd9-f072-4d4e-b374-f4c19bbf3a21</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 10 Nov 2024 23:31:15 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20241110-pastorais-da-iblnv-quem-somos-nos-por-jonas-p-barb-d9e29bd9/iblnv-20241110-pastorais-da-iblnv-quem-somos-nos-por-jonas-p-barb-d9e29bd9.mp3" length="48125404" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20241110-pastorais-da-iblnv-quem-somos-nos-por-jonas-p-barb-d9e29bd9/iblnv-20241110-pastorais-da-iblnv-quem-somos-nos-por-jonas-p-barb-d9e29bd9.mp3" length="48125404" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 10/11/2024&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -1507,7 +1508,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 17/11/2024&lt;/p&gt;
       <guid isPermaLink="false">9da0ff2c-7009-4c4f-a0a5-3fc8abbe6185</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 27 Oct 2024 20:35:45 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20241027-domingos-da-reforma-solus-christus-por-jonas-p-bar-9da0ff2c/iblnv-20241027-domingos-da-reforma-solus-christus-por-jonas-p-bar-9da0ff2c.mp3" length="32625244" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20241027-domingos-da-reforma-solus-christus-por-jonas-p-bar-9da0ff2c/iblnv-20241027-domingos-da-reforma-solus-christus-por-jonas-p-bar-9da0ff2c.mp3" length="32625244" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 29/10/2024&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -1523,7 +1524,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 17/11/2024&lt;/p&gt;
       <guid isPermaLink="false">33d34c0c-ce81-4ec7-afb0-541cdbfd0f7c</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 27 Oct 2024 20:30:36 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20241027-domingos-da-reforma-sola-gratia-por-tiago-oliveira-33d34c0c/iblnv-20241027-domingos-da-reforma-sola-gratia-por-tiago-oliveira-33d34c0c.mp3" length="31521892" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20241027-domingos-da-reforma-sola-gratia-por-tiago-oliveira-33d34c0c/iblnv-20241027-domingos-da-reforma-sola-gratia-por-tiago-oliveira-33d34c0c.mp3" length="31521892" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 22/10/2024&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -1539,7 +1540,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 17/11/2024&lt;/p&gt;
       <guid isPermaLink="false">9efde029-84ed-41e4-a8f8-d303896fa84f</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 06 Oct 2024 22:37:08 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20241006-os-simbolos-da-fe-e-o-evangelho-a-igreja-e-os-sacr-9efde029/iblnv-20241006-os-simbolos-da-fe-e-o-evangelho-a-igreja-e-os-sacr-9efde029.mp3" length="57117628" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20241006-os-simbolos-da-fe-e-o-evangelho-a-igreja-e-os-sacr-9efde029/iblnv-20241006-os-simbolos-da-fe-e-o-evangelho-a-igreja-e-os-sacr-9efde029.mp3" length="57117628" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 29/09/2024&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -1557,7 +1558,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 17/11/2024&lt;/p&gt;
       <guid isPermaLink="false">d9807252-9160-43ac-945d-76ac9ef06382</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 22 Sep 2024 22:26:28 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20240922-os-simbolos-da-fe-e-o-evangelho-credos-e-confissoe-d9807252/iblnv-20240922-os-simbolos-da-fe-e-o-evangelho-credos-e-confissoe-d9807252.mp3" length="36595684" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20240922-os-simbolos-da-fe-e-o-evangelho-credos-e-confissoe-d9807252/iblnv-20240922-os-simbolos-da-fe-e-o-evangelho-credos-e-confissoe-d9807252.mp3" length="36595684" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 22/09/2024
 
 &lt;/p&gt;
@@ -1576,7 +1577,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 15/09/2024&lt;/p&gt;
       <guid isPermaLink="false">849953b4-27be-45f2-bddd-12898384eb6d</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Mon, 16 Sep 2024 10:13:54 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20240916-os-simbolos-da-fe-e-o-evangelho-a-oracao-do-nosso-849953b4/iblnv-20240916-os-simbolos-da-fe-e-o-evangelho-a-oracao-do-nosso-849953b4.mp3" length="38443828" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20240916-os-simbolos-da-fe-e-o-evangelho-a-oracao-do-nosso-849953b4/iblnv-20240916-os-simbolos-da-fe-e-o-evangelho-a-oracao-do-nosso-849953b4.mp3" length="38443828" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;
 Sermão ministrado na Igreja Batista Livre Nova Vida em 15/09/2024&lt;/p&gt;
 </itunes:summary>
@@ -1593,7 +1594,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 15/09/2024&lt;/p&gt;
       <guid isPermaLink="false">630c9b4f-fbed-4d85-87a3-b77f2063a467</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 08 Sep 2024 22:37:27 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20240908-os-simbolos-da-fe-e-o-evangelho-10-mandamento-nao-630c9b4f/iblnv-20240908-os-simbolos-da-fe-e-o-evangelho-10-mandamento-nao-630c9b4f.mp3" length="48704212" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20240908-os-simbolos-da-fe-e-o-evangelho-10-mandamento-nao-630c9b4f/iblnv-20240908-os-simbolos-da-fe-e-o-evangelho-10-mandamento-nao-630c9b4f.mp3" length="48704212" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 08/09/2024&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -1610,7 +1611,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 01/09/2024.&lt;/p&gt;
       <guid isPermaLink="false">232cebac-b5ae-4c1c-ba96-81fd636c7397</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sat, 07 Sep 2024 22:36:45 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20240907-os-simbolos-da-fe-e-o-evangelho-9-mandamento-nao-d-232cebac/iblnv-20240907-os-simbolos-da-fe-e-o-evangelho-9-mandamento-nao-d-232cebac.mp3" length="31969684" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20240907-os-simbolos-da-fe-e-o-evangelho-9-mandamento-nao-d-232cebac/iblnv-20240907-os-simbolos-da-fe-e-o-evangelho-9-mandamento-nao-d-232cebac.mp3" length="31969684" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;
 Sermão ministrado na Igreja Batista Livre Nova Vida em 01/09/2024.&lt;/p&gt;
 </itunes:summary>
@@ -1627,7 +1628,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 01/09/2024.&lt;/p&gt;
       <guid isPermaLink="false">1a6c7e6b-7e35-4d2d-893f-5efc3d566c74</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sat, 07 Sep 2024 22:26:36 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20240907-os-simbolos-da-fe-e-o-evangelho-8-mandamento-nao-f-1a6c7e6b/iblnv-20240907-os-simbolos-da-fe-e-o-evangelho-8-mandamento-nao-f-1a6c7e6b.mp3" length="37922308" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20240907-os-simbolos-da-fe-e-o-evangelho-8-mandamento-nao-f-1a6c7e6b/iblnv-20240907-os-simbolos-da-fe-e-o-evangelho-8-mandamento-nao-f-1a6c7e6b.mp3" length="37922308" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 25/08/2024.&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -1643,7 +1644,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 01/09/2024.&lt;/p&gt;
       <guid isPermaLink="false">c999b7cd-3a32-48b5-8fc3-f69475e2319e</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 18 Aug 2024 17:27:14 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20240818-os-simbolos-da-fe-e-o-evangelho-7-mandamento-nao-a-c999b7cd/iblnv-20240818-os-simbolos-da-fe-e-o-evangelho-7-mandamento-nao-a-c999b7cd.mp3" length="68715244" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20240818-os-simbolos-da-fe-e-o-evangelho-7-mandamento-nao-a-c999b7cd/iblnv-20240818-os-simbolos-da-fe-e-o-evangelho-7-mandamento-nao-a-c999b7cd.mp3" length="68715244" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 18/08/2024&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -1659,7 +1660,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 01/09/2024.&lt;/p&gt;
       <guid isPermaLink="false">5c8d08c5-d4b7-4b3b-836f-9b446582859c</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 11 Aug 2024 21:30:11 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20240811-dia-dos-pais-grandes-poderes-grandes-responsabilid-5c8d08c5/iblnv-20240811-dia-dos-pais-grandes-poderes-grandes-responsabilid-5c8d08c5.mp3" length="46142165" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20240811-dia-dos-pais-grandes-poderes-grandes-responsabilid-5c8d08c5/iblnv-20240811-dia-dos-pais-grandes-poderes-grandes-responsabilid-5c8d08c5.mp3" length="46142165" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 21/07/2024&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -1675,7 +1676,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 01/09/2024.&lt;/p&gt;
       <guid isPermaLink="false">dcc03b2a-d3ec-430c-a52b-92e465ab7fd5</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sat, 27 Jul 2024 12:02:53 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20240727-os-simbolos-da-fe-e-o-evangelho-4-mandamento-lembr-dcc03b2a/iblnv-20240727-os-simbolos-da-fe-e-o-evangelho-4-mandamento-lembr-dcc03b2a.mp3" length="51351748" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20240727-os-simbolos-da-fe-e-o-evangelho-4-mandamento-lembr-dcc03b2a/iblnv-20240727-os-simbolos-da-fe-e-o-evangelho-4-mandamento-lembr-dcc03b2a.mp3" length="51351748" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 21/07/2024.&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -1691,7 +1692,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 01/09/2024.&lt;/p&gt;
       <guid isPermaLink="false">48856552-9efb-4b15-b6c5-73c330781474</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sat, 27 Jul 2024 12:00:22 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20240727-os-simbolos-da-fe-e-o-evangelho-3-mandamento-nao-t-48856552/iblnv-20240727-os-simbolos-da-fe-e-o-evangelho-3-mandamento-nao-t-48856552.mp3" length="67227796" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20240727-os-simbolos-da-fe-e-o-evangelho-3-mandamento-nao-t-48856552/iblnv-20240727-os-simbolos-da-fe-e-o-evangelho-3-mandamento-nao-t-48856552.mp3" length="67227796" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 14/07/2024.&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -1709,7 +1710,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 01/09/2024.&lt;/p&gt;
       <guid isPermaLink="false">8ad01542-faca-4dcd-9db1-f0db7146b078</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 07 Jul 2024 19:59:35 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20240707-os-simbolos-da-fe-e-o-evangelho-2-mandamento-nao-f-8ad01542/iblnv-20240707-os-simbolos-da-fe-e-o-evangelho-2-mandamento-nao-f-8ad01542.mp3" length="37720276" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20240707-os-simbolos-da-fe-e-o-evangelho-2-mandamento-nao-f-8ad01542/iblnv-20240707-os-simbolos-da-fe-e-o-evangelho-2-mandamento-nao-f-8ad01542.mp3" length="37720276" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 07/07/2024.
 
 &lt;/p&gt;
@@ -1730,7 +1731,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 30/06/2024.&lt;/p&gt;
       <guid isPermaLink="false">5f421069-97c2-4fc0-814d-789a5acb8f2d</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 30 Jun 2024 22:34:53 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20240630-os-simbolos-da-fe-e-o-evangelho-1-mandamento-nao-t-5f421069/iblnv-20240630-os-simbolos-da-fe-e-o-evangelho-1-mandamento-nao-t-5f421069.mp3" length="67365495" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20240630-os-simbolos-da-fe-e-o-evangelho-1-mandamento-nao-t-5f421069/iblnv-20240630-os-simbolos-da-fe-e-o-evangelho-1-mandamento-nao-t-5f421069.mp3" length="67365495" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;
 Sermão ministrado na Igreja Batista Livre Nova Vida em 30/06/2024.&lt;/p&gt;
 </itunes:summary>
@@ -1749,7 +1750,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 30/06/2024.&lt;/p&gt;
       <guid isPermaLink="false">1aed764f-da92-47da-9bc6-d37a9af60056</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 30 Jun 2024 22:28:47 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20240630-serie-panorama-biblico-a-igreja-de-laodiceia-pr-jo-1aed764f/iblnv-20240630-serie-panorama-biblico-a-igreja-de-laodiceia-pr-jo-1aed764f.mp3" length="48635932" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20240630-serie-panorama-biblico-a-igreja-de-laodiceia-pr-jo-1aed764f/iblnv-20240630-serie-panorama-biblico-a-igreja-de-laodiceia-pr-jo-1aed764f.mp3" length="48635932" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Ministrado na IBLNV&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -1765,7 +1766,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 30/06/2024.&lt;/p&gt;
       <guid isPermaLink="false">58775b59-ff21-4338-99f5-4426cdfc6619</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sat, 29 Jun 2024 00:02:14 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20240629-os-simbolos-da-fe-e-o-evangelho-introducao-por-jon-58775b59/iblnv-20240629-os-simbolos-da-fe-e-o-evangelho-introducao-por-jon-58775b59.mp3" length="59493724" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20240629-os-simbolos-da-fe-e-o-evangelho-introducao-por-jon-58775b59/iblnv-20240629-os-simbolos-da-fe-e-o-evangelho-introducao-por-jon-58775b59.mp3" length="59493724" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 23/06/2024.&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -1784,7 +1785,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 02/06/2024.&lt;/p&gt;
       <guid isPermaLink="false">90630c9e-1641-4829-98e4-29b92fe3c629</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sat, 08 Jun 2024 14:48:12 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20240608-serie-panorama-biblico-a-igreja-de-sardes-um-chama-90630c9e/iblnv-20240608-serie-panorama-biblico-a-igreja-de-sardes-um-chama-90630c9e.mp3" length="70258084" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20240608-serie-panorama-biblico-a-igreja-de-sardes-um-chama-90630c9e/iblnv-20240608-serie-panorama-biblico-a-igreja-de-sardes-um-chama-90630c9e.mp3" length="70258084" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;
 Sermão ministrado na Igreja Batista Livre Nova Vida em 02/06/2024.&lt;/p&gt;
 </itunes:summary>
@@ -1801,7 +1802,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 02/06/2024.&lt;/p&gt;
       <guid isPermaLink="false">b4f3c601-1904-4fc0-8b6b-2b7ffb8a6f35</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Tue, 28 May 2024 11:02:34 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20240528-serie-panorama-biblico-a-igreja-de-tiatira-fidelid-b4f3c601/iblnv-20240528-serie-panorama-biblico-a-igreja-de-tiatira-fidelid-b4f3c601.mp3" length="65447100" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20240528-serie-panorama-biblico-a-igreja-de-tiatira-fidelid-b4f3c601/iblnv-20240528-serie-panorama-biblico-a-igreja-de-tiatira-fidelid-b4f3c601.mp3" length="65447100" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Ministrado na IBLNV em 26/05&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>true</itunes:explicit>
@@ -1819,7 +1820,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 02/06/2024.&lt;/p&gt;
       <guid isPermaLink="false">81438e20-1852-4a1b-bbfb-742b8e0a506d</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 19 May 2024 20:08:13 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20240519-serie-panorama-biblico-a-igreja-de-pergamo-pr-jona-81438e20/iblnv-20240519-serie-panorama-biblico-a-igreja-de-pergamo-pr-jona-81438e20.mp3" length="86350996" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20240519-serie-panorama-biblico-a-igreja-de-pergamo-pr-jona-81438e20/iblnv-20240519-serie-panorama-biblico-a-igreja-de-pergamo-pr-jona-81438e20.mp3" length="86350996" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 19/05/2024.
 
 &lt;/p&gt;
@@ -1839,7 +1840,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 02/06/2024.&lt;/p&gt;
       <guid isPermaLink="false">a9590d22-fd01-4759-9057-572d35bc9d2b</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 19 May 2024 20:05:30 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20240519-serie-panorama-biblico-igreja-de-efeso-valores-que-a9590d22/iblnv-20240519-serie-panorama-biblico-igreja-de-efeso-valores-que-a9590d22.mp3" length="64218028" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20240519-serie-panorama-biblico-igreja-de-efeso-valores-que-a9590d22/iblnv-20240519-serie-panorama-biblico-igreja-de-efeso-valores-que-a9590d22.mp3" length="64218028" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 12/05/2024.
 
 &lt;/p&gt;
@@ -1858,7 +1859,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 21/04/2024.&lt;/p&gt;
       <guid isPermaLink="false">80708d1e-9bbc-40f4-aef8-9b37d31f2cf1</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Tue, 23 Apr 2024 10:28:40 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20240423-serie-panorama-biblico-cartas-a-um-apostolo-judas-80708d1e/iblnv-20240423-serie-panorama-biblico-cartas-a-um-apostolo-judas-80708d1e.mp3" length="55722121" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20240423-serie-panorama-biblico-cartas-a-um-apostolo-judas-80708d1e/iblnv-20240423-serie-panorama-biblico-cartas-a-um-apostolo-judas-80708d1e.mp3" length="55722121" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;
 Sermão ministrado na Igreja Batista Livre Nova Vida em 21/04/2024.&lt;/p&gt;
 </itunes:summary>
@@ -1875,7 +1876,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 21/04/2024.&lt;/p&gt;
       <guid isPermaLink="false">34571d27-9a9b-4faa-a22f-12515970e944</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Mon, 15 Apr 2024 22:20:47 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20240415-simposio-a-importancia-da-igreja-local-atos-29-com-34571d27/iblnv-20240415-simposio-a-importancia-da-igreja-local-atos-29-com-34571d27.mp3" length="46972900" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20240415-simposio-a-importancia-da-igreja-local-atos-29-com-34571d27/iblnv-20240415-simposio-a-importancia-da-igreja-local-atos-29-com-34571d27.mp3" length="46972900" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado no Simpósio - A importância da igreja local em 14/04/2024.&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -1895,7 +1896,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 21/04/2024.&lt;/p&gt;
       <guid isPermaLink="false">adf08cab-6afa-4e78-9d38-9d58d949ed6d</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Mon, 15 Apr 2024 22:17:01 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20240415-simposio-a-importancia-da-igreja-local-a-igreja-co-adf08cab/iblnv-20240415-simposio-a-importancia-da-igreja-local-a-igreja-co-adf08cab.mp3" length="46923988" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20240415-simposio-a-importancia-da-igreja-local-a-igreja-co-adf08cab/iblnv-20240415-simposio-a-importancia-da-igreja-local-a-igreja-co-adf08cab.mp3" length="46923988" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado no Simpósio - A importância da igreja local em 13/04/2024.
 
 &lt;/p&gt;
@@ -1917,7 +1918,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 21/04/2024.&lt;/p&gt;
       <guid isPermaLink="false">a6a75c70-90b2-4961-889d-a9ede3be2d83</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Mon, 15 Apr 2024 22:14:00 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20240415-simposio-a-importancia-da-igreja-local-a-teologia-a6a75c70/iblnv-20240415-simposio-a-importancia-da-igreja-local-a-teologia-a6a75c70.mp3" length="37307164" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20240415-simposio-a-importancia-da-igreja-local-a-teologia-a6a75c70/iblnv-20240415-simposio-a-importancia-da-igreja-local-a-teologia-a6a75c70.mp3" length="37307164" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado no Simpósio - A importância da igreja local em 13/04/2024.
 
 &lt;/p&gt;
@@ -1941,7 +1942,7 @@ Sermão ministrado no Simpósio - A importância da igreja local em 13/04/2024.
       <guid isPermaLink="false">aa973a17-945d-42c7-a993-d481befdf745</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Mon, 15 Apr 2024 22:11:20 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20240415-simposio-a-importancia-da-igreja-local-igreja-um-l-aa973a17/iblnv-20240415-simposio-a-importancia-da-igreja-local-igreja-um-l-aa973a17.mp3" length="29818684" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20240415-simposio-a-importancia-da-igreja-local-igreja-um-l-aa973a17/iblnv-20240415-simposio-a-importancia-da-igreja-local-igreja-um-l-aa973a17.mp3" length="29818684" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;
 
 Sermão ministrado no Simpósio - A importância da igreja local em 13/04/2024.
@@ -1965,7 +1966,7 @@ Sermão ministrado no Simpósio - A importância da igreja local em 13/04/2024.
       <guid isPermaLink="false">b89ed7f3-5ad5-4120-9ac3-e4f2b1e643df</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Mon, 15 Apr 2024 22:08:47 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20240415-simposio-a-importancia-da-igreja-local-a-capacitac-b89ed7f3/iblnv-20240415-simposio-a-importancia-da-igreja-local-a-capacitac-b89ed7f3.mp3" length="51475445" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20240415-simposio-a-importancia-da-igreja-local-a-capacitac-b89ed7f3/iblnv-20240415-simposio-a-importancia-da-igreja-local-a-capacitac-b89ed7f3.mp3" length="51475445" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado no Simpósio - A importância da igreja local em 13/04/2024.
 
 &lt;/p&gt;
@@ -1986,7 +1987,7 @@ Sermão ministrado no Simpósio - A importância da igreja local em 13/04/2024.&
       <guid isPermaLink="false">b781d91c-dbae-42cb-8d11-8bea566447c7</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Mon, 15 Apr 2024 22:04:58 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20240415-simposio-a-importancia-da-igreja-local-a-formacao-b781d91c/iblnv-20240415-simposio-a-importancia-da-igreja-local-a-formacao-b781d91c.mp3" length="55612468" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20240415-simposio-a-importancia-da-igreja-local-a-formacao-b781d91c/iblnv-20240415-simposio-a-importancia-da-igreja-local-a-formacao-b781d91c.mp3" length="55612468" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;
 Sermão ministrado no Simpósio - A importância da igreja local em 13/04/2024.&lt;/p&gt;
 </itunes:summary>
@@ -2006,7 +2007,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 07/04/2024.&lt;/p&gt;
       <guid isPermaLink="false">1e59fc35-2606-4256-9c82-3d268ae9b3e9</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 14 Apr 2024 10:11:09 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20240414-serie-panorama-biblico-pedro-1-e-2-cartas-de-um-ap-1e59fc35/iblnv-20240414-serie-panorama-biblico-pedro-1-e-2-cartas-de-um-ap-1e59fc35.mp3" length="52302706" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20240414-serie-panorama-biblico-pedro-1-e-2-cartas-de-um-ap-1e59fc35/iblnv-20240414-serie-panorama-biblico-pedro-1-e-2-cartas-de-um-ap-1e59fc35.mp3" length="52302706" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;
 Sermão ministrado na Igreja Batista Livre Nova Vida em 07/04/2024.&lt;/p&gt;
 </itunes:summary>
@@ -2025,7 +2026,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 07/04/2024.&lt;/p&gt;
       <guid isPermaLink="false">31b21cc7-5b4f-4d30-a952-695ec896528e</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 24 Mar 2024 18:33:01 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20240324-serie-panorama-biblico-tiago-pr-jonas-barbosa-31b21cc7/iblnv-20240324-serie-panorama-biblico-tiago-pr-jonas-barbosa-31b21cc7.mp3" length="61414374" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20240324-serie-panorama-biblico-tiago-pr-jonas-barbosa-31b21cc7/iblnv-20240324-serie-panorama-biblico-tiago-pr-jonas-barbosa-31b21cc7.mp3" length="61414374" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 24/03/2024.
 
 &lt;/p&gt;
@@ -2046,7 +2047,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 10/03/2024.&lt;/p&gt;
       <guid isPermaLink="false">bb2e76a8-2b5c-4622-b188-51e6bd3921f6</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 10 Mar 2024 23:40:47 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20240310-serie-panorama-biblico-tito-mauro-vicente-bb2e76a8/iblnv-20240310-serie-panorama-biblico-tito-mauro-vicente-bb2e76a8.mp3" length="56796297" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20240310-serie-panorama-biblico-tito-mauro-vicente-bb2e76a8/iblnv-20240310-serie-panorama-biblico-tito-mauro-vicente-bb2e76a8.mp3" length="56796297" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;
 Sermão ministrado na Igreja Batista Livre Nova Vida em 10/03/2024.&lt;/p&gt;
 </itunes:summary>
@@ -2066,7 +2067,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 10/03/2024.&lt;/p&gt;
       <guid isPermaLink="false">5b96bb10-2cdf-490c-9486-d925de2426a9</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Thu, 29 Feb 2024 22:10:49 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20240229-retiro-das-igrejas-acolhimento-perdao-e-chamado-pr-5b96bb10/iblnv-20240229-retiro-das-igrejas-acolhimento-perdao-e-chamado-pr-5b96bb10.mp3" length="19897675" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20240229-retiro-das-igrejas-acolhimento-perdao-e-chamado-pr-5b96bb10/iblnv-20240229-retiro-das-igrejas-acolhimento-perdao-e-chamado-pr-5b96bb10.mp3" length="19897675" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado no Retiro das Igrejas em 10/02/2024.
 &lt;/p&gt;
 </itunes:summary>
@@ -2087,7 +2088,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 10/03/2024.&lt;/p&gt;
       <guid isPermaLink="false">169d45dd-9517-49b6-9c5f-6bbcaff20efa</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Thu, 29 Feb 2024 21:55:43 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20240229-serie-panorama-biblico-carta-aos-filipenses-mauro-169d45dd/iblnv-20240229-serie-panorama-biblico-carta-aos-filipenses-mauro-169d45dd.mp3" length="45670060" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20240229-serie-panorama-biblico-carta-aos-filipenses-mauro-169d45dd/iblnv-20240229-serie-panorama-biblico-carta-aos-filipenses-mauro-169d45dd.mp3" length="45670060" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 24/02/2024.
 
 &lt;/p&gt;
@@ -2109,7 +2110,7 @@ Sermão ministrado no Retiro das Igrejas em 13/02/2024.
       <guid isPermaLink="false">9e761788-e104-4f37-b18a-3a1a06b6f2ab</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Mon, 26 Feb 2024 10:19:11 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20240226-retiro-das-igrejas-a-dimensao-relacional-da-igreja-9e761788/iblnv-20240226-retiro-das-igrejas-a-dimensao-relacional-da-igreja-9e761788.mp3" length="40359169" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20240226-retiro-das-igrejas-a-dimensao-relacional-da-igreja-9e761788/iblnv-20240226-retiro-das-igrejas-a-dimensao-relacional-da-igreja-9e761788.mp3" length="40359169" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;
 Sermão ministrado no Retiro das Igrejas em 13/02/2024.
 &lt;/p&gt;
@@ -2129,7 +2130,7 @@ Sermão ministrado no Retiro das Igrejas em 13/02/2024.
       <guid isPermaLink="false">b9c58f81-27bc-46df-92eb-3afe64ded532</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Mon, 26 Feb 2024 10:18:38 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20240226-retiro-das-igrejas-lugar-de-intimidade-discipulado-b9c58f81/iblnv-20240226-retiro-das-igrejas-lugar-de-intimidade-discipulado-b9c58f81.mp3" length="47822823" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20240226-retiro-das-igrejas-lugar-de-intimidade-discipulado-b9c58f81/iblnv-20240226-retiro-das-igrejas-lugar-de-intimidade-discipulado-b9c58f81.mp3" length="47822823" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado no Retiro das Igrejas em 13/02/2024.&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -2147,7 +2148,7 @@ Sermão ministrado no Retiro das Igrejas em 13/02/2024.
       <guid isPermaLink="false">ca76adc8-0019-4581-9ec1-ceed61a007ec</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Mon, 26 Feb 2024 10:18:09 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20240226-retiro-das-igrejas-lugar-de-comunhao-servico-e-cel-ca76adc8/iblnv-20240226-retiro-das-igrejas-lugar-de-comunhao-servico-e-cel-ca76adc8.mp3" length="41345833" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20240226-retiro-das-igrejas-lugar-de-comunhao-servico-e-cel-ca76adc8/iblnv-20240226-retiro-das-igrejas-lugar-de-comunhao-servico-e-cel-ca76adc8.mp3" length="41345833" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado no Retiro das Igrejas em 12/02/2024.&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -2165,7 +2166,7 @@ Sermão ministrado no Retiro das Igrejas em 13/02/2024.
       <guid isPermaLink="false">dd3c309f-1da9-43f8-9b90-43d8c15c5a07</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Mon, 26 Feb 2024 10:17:25 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20240226-retiro-das-igrejas-adocao-e-santificacao-pr-jeff-f-dd3c309f/iblnv-20240226-retiro-das-igrejas-adocao-e-santificacao-pr-jeff-f-dd3c309f.mp3" length="50612391" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20240226-retiro-das-igrejas-adocao-e-santificacao-pr-jeff-f-dd3c309f/iblnv-20240226-retiro-das-igrejas-adocao-e-santificacao-pr-jeff-f-dd3c309f.mp3" length="50612391" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado no Retiro das Igrejas em 12/02/2024.&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -2183,7 +2184,7 @@ Sermão ministrado no Retiro das Igrejas em 13/02/2024.
       <guid isPermaLink="false">9b89f1c1-089c-4b78-a94b-a66403c75e17</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Mon, 19 Feb 2024 23:07:21 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20240219-serie-panorama-biblico-carta-aos-efesios-pr-jonas-9b89f1c1/iblnv-20240219-serie-panorama-biblico-carta-aos-efesios-pr-jonas-9b89f1c1.mp3" length="79597692" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20240219-serie-panorama-biblico-carta-aos-efesios-pr-jonas-9b89f1c1/iblnv-20240219-serie-panorama-biblico-carta-aos-efesios-pr-jonas-9b89f1c1.mp3" length="79597692" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 04/02/2024.&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -2203,7 +2204,7 @@ Sermão ministrado no Retiro das Igrejas em 13/02/2024.
       <guid isPermaLink="false">911b577f-ca94-485b-a3fa-4d9da417a697</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 18 Feb 2024 23:22:54 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20240218-retiro-das-igrejas-a-adocao-de-um-traidor-pr-jeff-911b577f/iblnv-20240218-retiro-das-igrejas-a-adocao-de-um-traidor-pr-jeff-911b577f.mp3" length="35214508" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20240218-retiro-das-igrejas-a-adocao-de-um-traidor-pr-jeff-911b577f/iblnv-20240218-retiro-das-igrejas-a-adocao-de-um-traidor-pr-jeff-911b577f.mp3" length="35214508" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado no Retiro das Igrejas em 11/02/2024.
 
 &lt;/p&gt;
@@ -2224,7 +2225,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 18/02/2024.&lt;/p&gt;
       <guid isPermaLink="false">8ac1ba8f-5537-45a1-9ebd-f6c9659726d2</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 18 Feb 2024 22:50:57 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20240218-serie-panorama-biblico-carta-a-filemon-pr-jonas-ba-8ac1ba8f/iblnv-20240218-serie-panorama-biblico-carta-a-filemon-pr-jonas-ba-8ac1ba8f.mp3" length="54515310" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20240218-serie-panorama-biblico-carta-a-filemon-pr-jonas-ba-8ac1ba8f/iblnv-20240218-serie-panorama-biblico-carta-a-filemon-pr-jonas-ba-8ac1ba8f.mp3" length="54515310" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;
 Sermão ministrado na Igreja Batista Livre Nova Vida em 18/02/2024.&lt;/p&gt;
 </itunes:summary>
@@ -2245,7 +2246,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 18/02/2024.&lt;/p&gt;
       <guid isPermaLink="false">8bbfebab-923e-45e2-8272-4d8791428c37</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Thu, 28 Dec 2023 15:09:20 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20231228-serie-panorama-biblico-o-verbo-o-natal-pr-alan-lom-8bbfebab/iblnv-20231228-serie-panorama-biblico-o-verbo-o-natal-pr-alan-lom-8bbfebab.mp3" length="54173976" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20231228-serie-panorama-biblico-o-verbo-o-natal-pr-alan-lom-8bbfebab/iblnv-20231228-serie-panorama-biblico-o-verbo-o-natal-pr-alan-lom-8bbfebab.mp3" length="54173976" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 24/12/2023.
 
 &lt;/p&gt;
@@ -2268,7 +2269,7 @@ SÉRIE PANORAMA BÍBLICO | Os sinóticos| Pr. Jonas Barbosa
       <guid isPermaLink="false">f9813f84-3424-4f10-a4fb-f0f20ce1c573</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Mon, 18 Dec 2023 14:22:11 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20231218-serie-panorama-biblico-os-sinoticos-pr-jonas-barbo-f9813f84/iblnv-20231218-serie-panorama-biblico-os-sinoticos-pr-jonas-barbo-f9813f84.mp3" length="70935480" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20231218-serie-panorama-biblico-os-sinoticos-pr-jonas-barbo-f9813f84/iblnv-20231218-serie-panorama-biblico-os-sinoticos-pr-jonas-barbo-f9813f84.mp3" length="70935480" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;
 SÉRIE PANORAMA BÍBLICO | Os sinóticos| Pr. Jonas Barbosa
 
@@ -2289,7 +2290,7 @@ SÉRIE PANORAMA BÍBLICO | Os sinóticos| Pr. Jonas Barbosa
       <guid isPermaLink="false">cc5a580e-b418-4f52-9c45-8cd77971898f</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Wed, 06 Dec 2023 15:59:50 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20231206-serie-panorama-biblico-jo-pr-jonas-barbosa-cc5a580e/iblnv-20231206-serie-panorama-biblico-jo-pr-jonas-barbosa-cc5a580e.mp3" length="62039634" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20231206-serie-panorama-biblico-jo-pr-jonas-barbosa-cc5a580e/iblnv-20231206-serie-panorama-biblico-jo-pr-jonas-barbosa-cc5a580e.mp3" length="62039634" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;SÉRIE PANORAMA BÍBLICO - Jó | Pr. Jonas Barbosa&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -2308,7 +2309,7 @@ SERIE PASTORAL - CONSELHOS DE UM PASTOR À SUA IGREJA | PR. JONAS BARBOSA
       <guid isPermaLink="false">34a61872-cdbd-46d5-98ff-764cb6866cd1</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 26 Nov 2023 19:24:38 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20231126-serie-pastoral-conselhos-de-um-pastor-a-sua-igreja-34a61872/iblnv-20231126-serie-pastoral-conselhos-de-um-pastor-a-sua-igreja-34a61872.mp3" length="56778456" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20231126-serie-pastoral-conselhos-de-um-pastor-a-sua-igreja-34a61872/iblnv-20231126-serie-pastoral-conselhos-de-um-pastor-a-sua-igreja-34a61872.mp3" length="56778456" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;
 SERIE PASTORAL - CONSELHOS DE UM PASTOR À SUA IGREJA | PR. JONAS BARBOSA
 
@@ -2332,7 +2333,7 @@ SERIE PASTORAL - CENTRALIDADE DA PALAVRA | PR. JONAS BARBOSA
       <guid isPermaLink="false">43580581-d291-4aa4-9631-eff336219466</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Wed, 22 Nov 2023 11:00:30 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20231122-serie-pastoral-centralidade-da-palavra-43580581/iblnv-20231122-serie-pastoral-centralidade-da-palavra-43580581.mp3" length="41099832" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20231122-serie-pastoral-centralidade-da-palavra-43580581/iblnv-20231122-serie-pastoral-centralidade-da-palavra-43580581.mp3" length="41099832" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;
 SERIE PASTORAL - CENTRALIDADE DA PALAVRA | PR. JONAS BARBOSA
 
@@ -2356,7 +2357,7 @@ SERIE PASTORAL - VIDA EM COMUNHÃO | PR. JONAS BARBOSA
       <guid isPermaLink="false">af514605-ef2f-4bb2-bf29-e9a37c5cb1d4</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 12 Nov 2023 18:35:29 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20231112-serie-pastoral-vida-em-comunhao-comunhao-af514605/iblnv-20231112-serie-pastoral-vida-em-comunhao-comunhao-af514605.mp3" length="46803384" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20231112-serie-pastoral-vida-em-comunhao-comunhao-af514605/iblnv-20231112-serie-pastoral-vida-em-comunhao-comunhao-af514605.mp3" length="46803384" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;
 SERIE PASTORAL - VIDA EM COMUNHÃO | PR. JONAS BARBOSA
 
@@ -2377,7 +2378,7 @@ SERIE PASTORAL - VIDA EM COMUNHÃO | PR. JONAS BARBOSA
       <guid isPermaLink="false">3d472d2f-2346-4387-8bae-7ad65cb5e033</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Thu, 09 Nov 2023 12:46:12 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20231109-serie-pastoral-diaconia-o-lugar-do-servico-3d472d2f/iblnv-20231109-serie-pastoral-diaconia-o-lugar-do-servico-3d472d2f.mp3" length="58950471" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20231109-serie-pastoral-diaconia-o-lugar-do-servico-3d472d2f/iblnv-20231109-serie-pastoral-diaconia-o-lugar-do-servico-3d472d2f.mp3" length="58950471" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;SERIE PASTORAL - DIACONIA | PR. JONAS BARBOSA&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -2395,7 +2396,7 @@ SERIE PASTORAL - VIDA EM COMUNHÃO | PR. JONAS BARBOSA
       <guid isPermaLink="false">23716092-4e29-4899-a4ee-a5120407d340</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 29 Oct 2023 19:29:19 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20231029-serie-506-anos-reforma-protestante-soli-deo-gloria-23716092/iblnv-20231029-serie-506-anos-reforma-protestante-soli-deo-gloria-23716092.mp3" length="60677254" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20231029-serie-506-anos-reforma-protestante-soli-deo-gloria-23716092/iblnv-20231029-serie-506-anos-reforma-protestante-soli-deo-gloria-23716092.mp3" length="60677254" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre em 29/10/2023
 
 &lt;/p&gt;
@@ -2417,7 +2418,7 @@ SERIE PASTORAL - VIDA EM COMUNHÃO | PR. JONAS BARBOSA
       <guid isPermaLink="false">c97f7b07-199b-4393-9ccc-08139304e8cf</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 22 Oct 2023 17:34:05 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20231022-serie-506-anos-reforma-protestante-solus-christus-c97f7b07/iblnv-20231022-serie-506-anos-reforma-protestante-solus-christus-c97f7b07.mp3" length="53026104" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20231022-serie-506-anos-reforma-protestante-solus-christus-c97f7b07/iblnv-20231022-serie-506-anos-reforma-protestante-solus-christus-c97f7b07.mp3" length="53026104" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre em 22/10/2023
 
 &lt;/p&gt;
@@ -2440,7 +2441,7 @@ Sermão ministrado na Igreja Batista Livre em 15/10/2023
       <guid isPermaLink="false">b600e928-4e86-41a7-bf4a-3070342102cc</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sat, 21 Oct 2023 12:07:43 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20231021-serie-506-anos-reforma-protestante-sola-gratia-pr-b600e928/iblnv-20231021-serie-506-anos-reforma-protestante-sola-gratia-pr-b600e928.mp3" length="46049974" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20231021-serie-506-anos-reforma-protestante-sola-gratia-pr-b600e928/iblnv-20231021-serie-506-anos-reforma-protestante-sola-gratia-pr-b600e928.mp3" length="46049974" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;
 Sermão ministrado na Igreja Batista Livre em 15/10/2023
 
@@ -2464,7 +2465,7 @@ Sermão ministrado na Igreja Batista Livre em 15/10/2023
       <guid isPermaLink="false">deb44d97-5942-4ba3-9ae4-634ea519347a</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Mon, 25 Sep 2023 09:57:13 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20230925-serie-panorama-biblico-profeta-ageu-mauro-vicente-deb44d97/iblnv-20230925-serie-panorama-biblico-profeta-ageu-mauro-vicente-deb44d97.mp3" length="49306416" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20230925-serie-panorama-biblico-profeta-ageu-mauro-vicente-deb44d97/iblnv-20230925-serie-panorama-biblico-profeta-ageu-mauro-vicente-deb44d97.mp3" length="49306416" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;
 &lt;strong&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 24/09/2023.&lt;/strong&gt;
 
@@ -2488,7 +2489,7 @@ Sermão ministrado na Igreja Batista Livre em 15/10/2023
       <guid isPermaLink="false">a9de7d73-25d3-460e-a7f3-0b0190293aba</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 10 Sep 2023 21:06:25 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20230910-serie-panorama-biblico-profeta-ezequiel-pr-jonas-b-a9de7d73/iblnv-20230910-serie-panorama-biblico-profeta-ezequiel-pr-jonas-b-a9de7d73.mp3" length="70611293" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20230910-serie-panorama-biblico-profeta-ezequiel-pr-jonas-b-a9de7d73/iblnv-20230910-serie-panorama-biblico-profeta-ezequiel-pr-jonas-b-a9de7d73.mp3" length="70611293" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;
 &lt;strong&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 10/09/2023.&lt;/strong&gt;
 
@@ -2512,7 +2513,7 @@ Sermão ministrado na Igreja Batista Livre em 15/10/2023
       <guid isPermaLink="false">1fd901b0-510a-4d1f-8fae-d0842d49ba06</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 03 Sep 2023 20:54:56 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20230903-serie-panorama-biblico-profeta-habacuque-pr-jonas-1fd901b0/iblnv-20230903-serie-panorama-biblico-profeta-habacuque-pr-jonas-1fd901b0.mp3" length="65282448" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20230903-serie-panorama-biblico-profeta-habacuque-pr-jonas-1fd901b0/iblnv-20230903-serie-panorama-biblico-profeta-habacuque-pr-jonas-1fd901b0.mp3" length="65282448" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;
 &lt;strong&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 03/09/2023.&lt;/strong&gt;
 
@@ -2536,7 +2537,7 @@ Sermão ministrado na Igreja Batista Livre em 15/10/2023
       <guid isPermaLink="false">ea34ec32-05ac-4536-8337-facb6b0a573c</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 27 Aug 2023 22:50:08 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20230827-serie-panorama-biblico-profeta-jeremias-mauro-vice-ea34ec32/iblnv-20230827-serie-panorama-biblico-profeta-jeremias-mauro-vice-ea34ec32.mp3" length="51367152" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20230827-serie-panorama-biblico-profeta-jeremias-mauro-vice-ea34ec32/iblnv-20230827-serie-panorama-biblico-profeta-jeremias-mauro-vice-ea34ec32.mp3" length="51367152" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;
 &lt;strong&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 27/08/2023.&lt;/strong&gt;
 
@@ -2560,7 +2561,7 @@ Sermão ministrado na Igreja Batista Livre em 15/10/2023
       <guid isPermaLink="false">fdff6067-1e65-4a52-9655-8791812a4b33</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Mon, 21 Aug 2023 20:40:43 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20230821-serie-panorama-biblico-profeta-sofonias-pr-jonas-b-fdff6067/iblnv-20230821-serie-panorama-biblico-profeta-sofonias-pr-jonas-b-fdff6067.mp3" length="63134366" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20230821-serie-panorama-biblico-profeta-sofonias-pr-jonas-b-fdff6067/iblnv-20230821-serie-panorama-biblico-profeta-sofonias-pr-jonas-b-fdff6067.mp3" length="63134366" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;
 &lt;strong&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 20/08/2023.&lt;/strong&gt;
 
@@ -2582,7 +2583,7 @@ Sermão ministrado na Igreja Batista Livre em 15/10/2023
       <guid isPermaLink="false">1e331d01-b3af-4319-8b38-4ddfd4c0af03</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Mon, 14 Aug 2023 19:38:20 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20230814-serie-panorama-biblico-profeta-naum-pr-jonas-barbo-1e331d01/iblnv-20230814-serie-panorama-biblico-profeta-naum-pr-jonas-barbo-1e331d01.mp3" length="37240163" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20230814-serie-panorama-biblico-profeta-naum-pr-jonas-barbo-1e331d01/iblnv-20230814-serie-panorama-biblico-profeta-naum-pr-jonas-barbo-1e331d01.mp3" length="37240163" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;
 &lt;strong&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 13/08/2023.&lt;/strong&gt;
 
@@ -2606,7 +2607,7 @@ Sermão ministrado na Igreja Batista Livre em 15/10/2023
       <guid isPermaLink="false">28c78466-dcfb-4acd-b754-17a4c06b4033</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Wed, 09 Aug 2023 21:29:07 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20230809-serie-panorama-biblico-profeta-miqueias-pr-jonas-b-28c78466/iblnv-20230809-serie-panorama-biblico-profeta-miqueias-pr-jonas-b-28c78466.mp3" length="54503058" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20230809-serie-panorama-biblico-profeta-miqueias-pr-jonas-b-28c78466/iblnv-20230809-serie-panorama-biblico-profeta-miqueias-pr-jonas-b-28c78466.mp3" length="54503058" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;
 &lt;strong&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 06/08/2023.&lt;/strong&gt;
 
@@ -2630,7 +2631,7 @@ Sermão ministrado na Igreja Batista Livre em 15/10/2023
       <guid isPermaLink="false">61fdb860-4cba-43b2-b53c-d3eca7ac0c59</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Mon, 31 Jul 2023 17:38:23 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20230731-serie-panorama-biblico-profeta-isaias-mauro-vicent-61fdb860/iblnv-20230731-serie-panorama-biblico-profeta-isaias-mauro-vicent-61fdb860.mp3" length="36479684" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20230731-serie-panorama-biblico-profeta-isaias-mauro-vicent-61fdb860/iblnv-20230731-serie-panorama-biblico-profeta-isaias-mauro-vicent-61fdb860.mp3" length="36479684" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;
 &lt;strong&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 30/07/2023.&lt;/strong&gt;
 
@@ -2652,7 +2653,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 23/07/2023.
       <guid isPermaLink="false">2203de89-4a7a-4988-a96b-97b7eeb77d70</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 23 Jul 2023 17:58:59 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20230723-serie-panorama-biblico-profeta-obadias-pr-tiago-ol-2203de89/iblnv-20230723-serie-panorama-biblico-profeta-obadias-pr-tiago-ol-2203de89.mp3" length="46962432" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20230723-serie-panorama-biblico-profeta-obadias-pr-tiago-ol-2203de89/iblnv-20230723-serie-panorama-biblico-profeta-obadias-pr-tiago-ol-2203de89.mp3" length="46962432" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;
 Sermão ministrado na Igreja Batista Livre Nova Vida em 23/07/2023.
 
@@ -2675,7 +2676,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 23/07/2023.
       <guid isPermaLink="false">49c2e7ed-0aa8-4812-b5fa-a7825ff17c80</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Tue, 18 Jul 2023 18:40:44 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20230718-serie-panorama-biblico-profeta-joel-pr-jonas-barbo-49c2e7ed/iblnv-20230718-serie-panorama-biblico-profeta-joel-pr-jonas-barbo-49c2e7ed.mp3" length="53327083" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20230718-serie-panorama-biblico-profeta-joel-pr-jonas-barbo-49c2e7ed/iblnv-20230718-serie-panorama-biblico-profeta-joel-pr-jonas-barbo-49c2e7ed.mp3" length="53327083" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 16/07/2023.
 
 &lt;/p&gt;
@@ -2698,7 +2699,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 23/07/2023.
       <guid isPermaLink="false">0226aaf0-2768-4624-a8bd-cd9862bdb582</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Mon, 17 Jul 2023 17:44:04 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20230717-serie-panorama-biblico-oseias-pr-jonas-barbosa-0226aaf0/iblnv-20230717-serie-panorama-biblico-oseias-pr-jonas-barbosa-0226aaf0.mp3" length="11053656" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20230717-serie-panorama-biblico-oseias-pr-jonas-barbosa-0226aaf0/iblnv-20230717-serie-panorama-biblico-oseias-pr-jonas-barbosa-0226aaf0.mp3" length="11053656" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 09/07/2023.&lt;/p&gt;
 &lt;p&gt;&lt;br&gt;
 
@@ -2722,7 +2723,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 02/07/2023.
       <guid isPermaLink="false">0c86719f-1b27-44ae-9235-964a1d81036d</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Thu, 06 Jul 2023 00:15:34 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20230706-serie-panorama-biblico-o-profeta-amos-pr-jonas-bar-0c86719f/iblnv-20230706-serie-panorama-biblico-o-profeta-amos-pr-jonas-bar-0c86719f.mp3" length="79269808" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20230706-serie-panorama-biblico-o-profeta-amos-pr-jonas-bar-0c86719f/iblnv-20230706-serie-panorama-biblico-o-profeta-amos-pr-jonas-bar-0c86719f.mp3" length="79269808" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;
 Sermão ministrado na Igreja Batista Livre Nova Vida em 02/07/2023.
 
@@ -2744,7 +2745,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 25/06/2023.
       <guid isPermaLink="false">43ce5e58-26aa-4683-8fbd-60fb278ec869</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Mon, 26 Jun 2023 23:43:09 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20230626-serie-panorama-biblico-o-profeta-jonas-irmao-mauro-43ce5e58/iblnv-20230626-serie-panorama-biblico-o-profeta-jonas-irmao-mauro-43ce5e58.mp3" length="46705300" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20230626-serie-panorama-biblico-o-profeta-jonas-irmao-mauro-43ce5e58/iblnv-20230626-serie-panorama-biblico-o-profeta-jonas-irmao-mauro-43ce5e58.mp3" length="46705300" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;
 Sermão ministrado na Igreja Batista Livre Nova Vida em 25/06/2023.
 
@@ -2768,7 +2769,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 18/06/2023.
       <guid isPermaLink="false">183a124e-7c71-499f-9893-9ee7419365f9</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Tue, 20 Jun 2023 22:25:22 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20230620-serie-panorama-biblico-o-reino-dividido-pr-jonas-b-183a124e/iblnv-20230620-serie-panorama-biblico-o-reino-dividido-pr-jonas-b-183a124e.mp3" length="68639080" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20230620-serie-panorama-biblico-o-reino-dividido-pr-jonas-b-183a124e/iblnv-20230620-serie-panorama-biblico-o-reino-dividido-pr-jonas-b-183a124e.mp3" length="68639080" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;
 Sermão ministrado na Igreja Batista Livre Nova Vida em 18/06/2023.
 
@@ -2792,7 +2793,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 11/06/2023.
       <guid isPermaLink="false">68148480-2b9c-4e78-93de-a1926e3e61fb</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sat, 17 Jun 2023 16:13:13 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20230617-serie-panorama-biblico-a-consagracao-do-templo-pr-68148480/iblnv-20230617-serie-panorama-biblico-a-consagracao-do-templo-pr-68148480.mp3" length="56690476" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20230617-serie-panorama-biblico-a-consagracao-do-templo-pr-68148480/iblnv-20230617-serie-panorama-biblico-a-consagracao-do-templo-pr-68148480.mp3" length="56690476" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;
 Sermão ministrado na Igreja Batista Livre Nova Vida em 11/06/2023.
 
@@ -2816,7 +2817,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 04/06/2023.
       <guid isPermaLink="false">7fc5abbf-6115-4296-908c-fbe271d45be1</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sat, 17 Jun 2023 16:09:36 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20230617-serie-panorama-biblico-reino-unificado-o-rei-salom-7fc5abbf/iblnv-20230617-serie-panorama-biblico-reino-unificado-o-rei-salom-7fc5abbf.mp3" length="59290393" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20230617-serie-panorama-biblico-reino-unificado-o-rei-salom-7fc5abbf/iblnv-20230617-serie-panorama-biblico-reino-unificado-o-rei-salom-7fc5abbf.mp3" length="59290393" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;
 Sermão ministrado na Igreja Batista Livre Nova Vida em 04/06/2023.
 
@@ -2840,7 +2841,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 28/05/2023.
       <guid isPermaLink="false">e7930895-b199-4629-88f6-545c606391c2</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Wed, 31 May 2023 20:31:25 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20230531-serie-panorama-biblico-reino-unificado-o-rei-davi-e7930895/iblnv-20230531-serie-panorama-biblico-reino-unificado-o-rei-davi-e7930895.mp3" length="46400969" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20230531-serie-panorama-biblico-reino-unificado-o-rei-davi-e7930895/iblnv-20230531-serie-panorama-biblico-reino-unificado-o-rei-davi-e7930895.mp3" length="46400969" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;
 Sermão ministrado na Igreja Batista Livre Nova Vida em 28/05/2023.
 
@@ -2864,7 +2865,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 14/05/2023.
       <guid isPermaLink="false">243a60d0-fd6d-42b4-8c82-8ddb53e55f8a</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 14 May 2023 21:53:32 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20230514-serie-panorama-biblico-reino-unificado-samuel-pr-j-243a60d0/iblnv-20230514-serie-panorama-biblico-reino-unificado-samuel-pr-j-243a60d0.mp3" length="63672432" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20230514-serie-panorama-biblico-reino-unificado-samuel-pr-j-243a60d0/iblnv-20230514-serie-panorama-biblico-reino-unificado-samuel-pr-j-243a60d0.mp3" length="63672432" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;
 Sermão ministrado na Igreja Batista Livre Nova Vida em 14/05/2023.
 
@@ -2888,7 +2889,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 07/05/2023.
       <guid isPermaLink="false">5cbb6adb-ba8a-4809-bd15-cc1cafcf6740</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 07 May 2023 16:35:02 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20230507-serie-panorama-biblico-rute-e-a-vocacao-eficaz-pr-5cbb6adb/iblnv-20230507-serie-panorama-biblico-rute-e-a-vocacao-eficaz-pr-5cbb6adb.mp3" length="46553760" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20230507-serie-panorama-biblico-rute-e-a-vocacao-eficaz-pr-5cbb6adb/iblnv-20230507-serie-panorama-biblico-rute-e-a-vocacao-eficaz-pr-5cbb6adb.mp3" length="46553760" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;
 Sermão ministrado na Igreja Batista Livre Nova Vida em 07/05/2023.
 
@@ -2912,7 +2913,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 30/04/2023.
       <guid isPermaLink="false">b2e2428f-a676-4ee5-bcfc-084407246b16</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Mon, 01 May 2023 16:15:09 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20230501-serie-panorama-biblico-juizes-a-espiral-descendent-b2e2428f/iblnv-20230501-serie-panorama-biblico-juizes-a-espiral-descendent-b2e2428f.mp3" length="40930272" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20230501-serie-panorama-biblico-juizes-a-espiral-descendent-b2e2428f/iblnv-20230501-serie-panorama-biblico-juizes-a-espiral-descendent-b2e2428f.mp3" length="40930272" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;
 Sermão ministrado na Igreja Batista Livre Nova Vida em 30/04/2023.
 
@@ -2936,7 +2937,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 23/04/2023.
       <guid isPermaLink="false">9b68fa4f-bd94-4cea-958f-b53043ffa8ce</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Mon, 24 Apr 2023 23:06:32 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20230424-serie-panorama-biblico-juizes-o-que-deu-de-errado-9b68fa4f/iblnv-20230424-serie-panorama-biblico-juizes-o-que-deu-de-errado-9b68fa4f.mp3" length="28484712" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20230424-serie-panorama-biblico-juizes-o-que-deu-de-errado-9b68fa4f/iblnv-20230424-serie-panorama-biblico-juizes-o-que-deu-de-errado-9b68fa4f.mp3" length="28484712" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;
 Sermão ministrado na Igreja Batista Livre Nova Vida em 23/04/2023.
 
@@ -2960,7 +2961,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 16/04/2023.
       <guid isPermaLink="false">f8536601-3ff0-4b00-b5ff-c4a3803ee82a</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Mon, 17 Apr 2023 00:02:16 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20230417-serie-panorama-biblico-josue-israel-e-a-terra-prom-f8536601/iblnv-20230417-serie-panorama-biblico-josue-israel-e-a-terra-prom-f8536601.mp3" length="72299174" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20230417-serie-panorama-biblico-josue-israel-e-a-terra-prom-f8536601/iblnv-20230417-serie-panorama-biblico-josue-israel-e-a-terra-prom-f8536601.mp3" length="72299174" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;
 Sermão ministrado na Igreja Batista Livre Nova Vida em 16/04/2023.
 
@@ -2983,7 +2984,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 16/04/2023.
       <guid isPermaLink="false">ec6dde81-bf96-47d9-82ea-3c59ae466c75</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 09 Apr 2023 22:15:53 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20230409-serie-panorama-biblico-deuteronomio-o-chamado-a-fi-ec6dde81/iblnv-20230409-serie-panorama-biblico-deuteronomio-o-chamado-a-fi-ec6dde81.mp3" length="59578728" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20230409-serie-panorama-biblico-deuteronomio-o-chamado-a-fi-ec6dde81/iblnv-20230409-serie-panorama-biblico-deuteronomio-o-chamado-a-fi-ec6dde81.mp3" length="59578728" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 09/04/2023.
 
 &lt;/p&gt;
@@ -3006,7 +3007,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 02/04/2023.
       <guid isPermaLink="false">ebc2709e-aeb5-43d6-98b7-9a3acd68e750</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 02 Apr 2023 18:06:47 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20230402-serie-panorama-biblico-numeros-a-matematica-de-deu-ebc2709e/iblnv-20230402-serie-panorama-biblico-numeros-a-matematica-de-deu-ebc2709e.mp3" length="73884480" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20230402-serie-panorama-biblico-numeros-a-matematica-de-deu-ebc2709e/iblnv-20230402-serie-panorama-biblico-numeros-a-matematica-de-deu-ebc2709e.mp3" length="73884480" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;
 Sermão ministrado na Igreja Batista Livre Nova Vida em 02/04/2023.
 
@@ -3030,7 +3031,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 02/04/2023.
       <guid isPermaLink="false">95d53106-d8a0-475a-b4a5-41335e3dbb2e</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 26 Mar 2023 17:09:27 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20230326-serie-panorama-biblico-leviticos-a-lei-e-a-graca-p-95d53106/iblnv-20230326-serie-panorama-biblico-leviticos-a-lei-e-a-graca-p-95d53106.mp3" length="62788368" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20230326-serie-panorama-biblico-leviticos-a-lei-e-a-graca-p-95d53106/iblnv-20230326-serie-panorama-biblico-leviticos-a-lei-e-a-graca-p-95d53106.mp3" length="62788368" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;
 &lt;strong&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 26/03/2023.&lt;/strong&gt;
 
@@ -3054,7 +3055,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 02/04/2023.
       <guid isPermaLink="false">5422b931-18e2-4a27-bbbd-10a7d778f57a</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 19 Mar 2023 18:42:50 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20230319-serie-panorama-biblico-exodo-e-os-10-mandamentos-p-5422b931/iblnv-20230319-serie-panorama-biblico-exodo-e-os-10-mandamentos-p-5422b931.mp3" length="90702707" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20230319-serie-panorama-biblico-exodo-e-os-10-mandamentos-p-5422b931/iblnv-20230319-serie-panorama-biblico-exodo-e-os-10-mandamentos-p-5422b931.mp3" length="90702707" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;
 &lt;strong&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 19/03/2023.&lt;/strong&gt;
 
@@ -3075,7 +3076,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 02/04/2023.
       <guid isPermaLink="false">c997c209-3be2-41a5-8b57-4813590275b7</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Tue, 14 Mar 2023 23:54:19 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20230314-serie-panorama-biblico-a-biografia-de-moises-irmao-c997c209/iblnv-20230314-serie-panorama-biblico-a-biografia-de-moises-irmao-c997c209.mp3" length="39180072" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20230314-serie-panorama-biblico-a-biografia-de-moises-irmao-c997c209/iblnv-20230314-serie-panorama-biblico-a-biografia-de-moises-irmao-c997c209.mp3" length="39180072" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;&lt;strong&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 12/03/2023.&lt;/strong&gt;&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -3093,7 +3094,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 02/04/2023.
       <guid isPermaLink="false">b8d82f46-247c-49cb-aedf-302dce4d6eb6</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Tue, 07 Mar 2023 23:15:05 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20230307-serie-panorama-biblico-jose-e-a-perseveranca-dos-s-b8d82f46/iblnv-20230307-serie-panorama-biblico-jose-e-a-perseveranca-dos-s-b8d82f46.mp3" length="68677470" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20230307-serie-panorama-biblico-jose-e-a-perseveranca-dos-s-b8d82f46/iblnv-20230307-serie-panorama-biblico-jose-e-a-perseveranca-dos-s-b8d82f46.mp3" length="68677470" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;&lt;strong&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 05/03/2023.&lt;/strong&gt;&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -3111,7 +3112,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 02/04/2023.
       <guid isPermaLink="false">287d80ef-6c21-4a73-ace3-7acc3ca1c4cd</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Wed, 01 Mar 2023 20:56:13 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20230301-serie-panorama-biblico-jaco-e-a-eleicao-incondicio-287d80ef/iblnv-20230301-serie-panorama-biblico-jaco-e-a-eleicao-incondicio-287d80ef.mp3" length="63337824" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20230301-serie-panorama-biblico-jaco-e-a-eleicao-incondicio-287d80ef/iblnv-20230301-serie-panorama-biblico-jaco-e-a-eleicao-incondicio-287d80ef.mp3" length="63337824" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;&lt;strong&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 26/02/2023.&lt;/strong&gt;&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -3129,7 +3130,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 02/04/2023.
       <guid isPermaLink="false">729027c7-3444-4c4f-a87f-e81b4836720e</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Tue, 28 Feb 2023 23:33:38 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20230228-acamp-2023-palestra-6-a-centralidade-de-cristo-na-729027c7/iblnv-20230228-acamp-2023-palestra-6-a-centralidade-de-cristo-na-729027c7.mp3" length="40089468" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20230228-acamp-2023-palestra-6-a-centralidade-de-cristo-na-729027c7/iblnv-20230228-acamp-2023-palestra-6-a-centralidade-de-cristo-na-729027c7.mp3" length="40089468" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;ACAMP 2023 | Palestra 6 - A centralidade de Cristo na vida do jovem | John Diego&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -3147,7 +3148,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 02/04/2023.
       <guid isPermaLink="false">8682c061-0e38-4488-a46a-216010ca29ba</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Tue, 28 Feb 2023 23:18:00 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20230228-acamp-2023-palestra-5-a-centralidade-de-cristo-na-8682c061/iblnv-20230228-acamp-2023-palestra-5-a-centralidade-de-cristo-na-8682c061.mp3" length="64778806" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20230228-acamp-2023-palestra-5-a-centralidade-de-cristo-na-8682c061/iblnv-20230228-acamp-2023-palestra-5-a-centralidade-de-cristo-na-8682c061.mp3" length="64778806" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;ACAMP 2023 | Palestra 5 - A centralidade de Cristo na esfera pública | Tiago Oliveira&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -3165,7 +3166,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 02/04/2023.
       <guid isPermaLink="false">da2b1bd7-63c8-4147-a869-6bdfc8343b1c</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Fri, 24 Feb 2023 00:15:49 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20230224-acamp-2023-palestra-4-a-centralidade-de-cristo-na-da2b1bd7/iblnv-20230224-acamp-2023-palestra-4-a-centralidade-de-cristo-na-da2b1bd7.mp3" length="64919076" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20230224-acamp-2023-palestra-4-a-centralidade-de-cristo-na-da2b1bd7/iblnv-20230224-acamp-2023-palestra-4-a-centralidade-de-cristo-na-da2b1bd7.mp3" length="64919076" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;ACAMP 2023 | Palestra 4 - A centralidade de Cristo na criação de filhos | Pr. Jeff&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -3183,7 +3184,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 02/04/2023.
       <guid isPermaLink="false">62f129d3-a720-4373-bae8-d16cb4f2b4d2</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Fri, 24 Feb 2023 00:10:53 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20230224-acamp-2023-palestra-3-a-centralidade-de-cristo-par-62f129d3/iblnv-20230224-acamp-2023-palestra-3-a-centralidade-de-cristo-par-62f129d3.mp3" length="60215497" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20230224-acamp-2023-palestra-3-a-centralidade-de-cristo-par-62f129d3/iblnv-20230224-acamp-2023-palestra-3-a-centralidade-de-cristo-par-62f129d3.mp3" length="60215497" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;ACAMP 2023 | Palestra 3 - A centralidade de Cristo para o homem e para a mulher cristã | Pr. Wagner Gonçalves&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -3201,7 +3202,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 02/04/2023.
       <guid isPermaLink="false">3d1dd14d-23a1-4a6b-b744-7b786b10e5a8</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Fri, 24 Feb 2023 00:06:23 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20230224-acamp-2023-palestra-2-a-centralidade-de-cristo-na-3d1dd14d/iblnv-20230224-acamp-2023-palestra-2-a-centralidade-de-cristo-na-3d1dd14d.mp3" length="52425514" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20230224-acamp-2023-palestra-2-a-centralidade-de-cristo-na-3d1dd14d/iblnv-20230224-acamp-2023-palestra-2-a-centralidade-de-cristo-na-3d1dd14d.mp3" length="52425514" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;ACAMP 2023 | Palestra 2 - A centralidade de Cristo na igreja | Pr. Jeff&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -3219,7 +3220,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 02/04/2023.
       <guid isPermaLink="false">0d831632-8dc0-4b40-b089-a96e6b7a6464</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Thu, 23 Feb 2023 23:58:10 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20230223-acamp-2023-palestra-1-a-centralidade-de-cristo-na-0d831632/iblnv-20230223-acamp-2023-palestra-1-a-centralidade-de-cristo-na-0d831632.mp3" length="86895086" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20230223-acamp-2023-palestra-1-a-centralidade-de-cristo-na-0d831632/iblnv-20230223-acamp-2023-palestra-1-a-centralidade-de-cristo-na-0d831632.mp3" length="86895086" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;ACAMP 2023 | Palestra 1 - A centralidade de Cristo na família | Pr. Jonas Barbosa&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -3237,7 +3238,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 02/04/2023.
       <guid isPermaLink="false">306b750e-5167-4ddf-9135-28cdffad2eda</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 12 Feb 2023 18:04:32 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20230212-serie-panorama-biblico-isaque-e-a-expiacao-limitad-306b750e/iblnv-20230212-serie-panorama-biblico-isaque-e-a-expiacao-limitad-306b750e.mp3" length="70987152" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20230212-serie-panorama-biblico-isaque-e-a-expiacao-limitad-306b750e/iblnv-20230212-serie-panorama-biblico-isaque-e-a-expiacao-limitad-306b750e.mp3" length="70987152" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;&lt;strong&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 12/02/2023.&lt;/strong&gt;&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -3255,7 +3256,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 02/04/2023.
       <guid isPermaLink="false">11292b31-8fce-4746-a3c5-ecb859fb39d5</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 05 Feb 2023 21:08:30 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20230205-serie-panorama-biblico-abraao-e-a-graca-irresistiv-11292b31/iblnv-20230205-serie-panorama-biblico-abraao-e-a-graca-irresistiv-11292b31.mp3" length="71319408" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20230205-serie-panorama-biblico-abraao-e-a-graca-irresistiv-11292b31/iblnv-20230205-serie-panorama-biblico-abraao-e-a-graca-irresistiv-11292b31.mp3" length="71319408" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;&lt;strong&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 05/02/2023.&lt;/strong&gt;&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -3273,7 +3274,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 02/04/2023.
       <guid isPermaLink="false">399dfd85-8870-47d5-b475-1cde6e318410</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 29 Jan 2023 22:30:29 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20230129-serie-panorama-biblico-babel-irmao-mauro-vicente-399dfd85/iblnv-20230129-serie-panorama-biblico-babel-irmao-mauro-vicente-399dfd85.mp3" length="32272574" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20230129-serie-panorama-biblico-babel-irmao-mauro-vicente-399dfd85/iblnv-20230129-serie-panorama-biblico-babel-irmao-mauro-vicente-399dfd85.mp3" length="32272574" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;&lt;strong&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 29/01/2023.&lt;/strong&gt;&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -3291,7 +3292,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 02/04/2023.
       <guid isPermaLink="false">1e603560-540f-4651-89f6-42887006259f</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Sun, 22 Jan 2023 21:12:05 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20230122-serie-panorama-biblico-noe-e-o-diluvio-pr-jonas-ba-1e603560/iblnv-20230122-serie-panorama-biblico-noe-e-o-diluvio-pr-jonas-ba-1e603560.mp3" length="51228814" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20230122-serie-panorama-biblico-noe-e-o-diluvio-pr-jonas-ba-1e603560/iblnv-20230122-serie-panorama-biblico-noe-e-o-diluvio-pr-jonas-ba-1e603560.mp3" length="51228814" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;&lt;strong&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 22/01/2023.&lt;/strong&gt;&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -3309,7 +3310,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 02/04/2023.
       <guid isPermaLink="false">9aaba987-d67c-4682-b611-c50bd4c6f906</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Mon, 16 Jan 2023 18:21:34 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20230116-serie-panorama-biblico-criacao-queda-e-redencao-pr-9aaba987/iblnv-20230116-serie-panorama-biblico-criacao-queda-e-redencao-pr-9aaba987.mp3" length="75419634" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20230116-serie-panorama-biblico-criacao-queda-e-redencao-pr-9aaba987/iblnv-20230116-serie-panorama-biblico-criacao-queda-e-redencao-pr-9aaba987.mp3" length="75419634" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;&lt;strong&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 15/01/2023.&lt;/strong&gt;&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -3327,7 +3328,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 02/04/2023.
       <guid isPermaLink="false">a75d353e-9ae9-438b-9522-c2afcb3dfc7a</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Tue, 10 Jan 2023 11:34:55 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20230110-serie-panorama-biblico-introducao-pr-jonas-barbosa-a75d353e/iblnv-20230110-serie-panorama-biblico-introducao-pr-jonas-barbosa-a75d353e.mp3" length="62132273" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20230110-serie-panorama-biblico-introducao-pr-jonas-barbosa-a75d353e/iblnv-20230110-serie-panorama-biblico-introducao-pr-jonas-barbosa-a75d353e.mp3" length="62132273" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;&lt;strong&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 08/01/2023.&lt;/strong&gt;&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -3345,7 +3346,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 02/04/2023.
       <guid isPermaLink="false">d22cb3c1-f59d-4953-81cb-8995661276bf</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Mon, 02 Jan 2023 19:12:32 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20230102-culto-de-acao-de-grcas-o-envio-pr-jonas-barbosa-d22cb3c1/iblnv-20230102-culto-de-acao-de-grcas-o-envio-pr-jonas-barbosa-d22cb3c1.mp3" length="49330444" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20230102-culto-de-acao-de-grcas-o-envio-pr-jonas-barbosa-d22cb3c1/iblnv-20230102-culto-de-acao-de-grcas-o-envio-pr-jonas-barbosa-d22cb3c1.mp3" length="49330444" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;&lt;strong&gt;Sermão ministrado na Igreja Batista Livre Nova Vida em 01/01/2023.&lt;/strong&gt;&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -3363,7 +3364,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 02/04/2023.
       <guid isPermaLink="false">aac5b4da-6c37-414e-a43a-73a933f0a3f8</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Tue, 20 Dec 2022 13:48:10 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20221220-tempo-do-advento-a-missao-pr-jonas-barbosa-aac5b4da/iblnv-20221220-tempo-do-advento-a-missao-pr-jonas-barbosa-aac5b4da.mp3" length="32696455" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20221220-tempo-do-advento-a-missao-pr-jonas-barbosa-aac5b4da/iblnv-20221220-tempo-do-advento-a-missao-pr-jonas-barbosa-aac5b4da.mp3" length="32696455" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;&lt;strong&gt;Tempo do Advento - O Rei | Sermão ministrado na Igreja Batista Livre Nova Vida em 18/12/2022.&lt;/strong&gt;&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -3379,7 +3380,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 02/04/2023.
       <guid isPermaLink="false">2c9ef0ce-b61a-47a7-8b4c-5f2251db3c2c</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Tue, 13 Dec 2022 22:48:14 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20221213-tempo-do-advento-o-reino-pr-jeff-fromholz-2c9ef0ce/iblnv-20221213-tempo-do-advento-o-reino-pr-jeff-fromholz-2c9ef0ce.mp3" length="26582496" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20221213-tempo-do-advento-o-reino-pr-jeff-fromholz-2c9ef0ce/iblnv-20221213-tempo-do-advento-o-reino-pr-jeff-fromholz-2c9ef0ce.mp3" length="26582496" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;&lt;strong&gt;Tempo do Advento - O Reino | Sermão ministrado na Igreja Batista Livre Nova Vida em 11/12/2022.&lt;/strong&gt;&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
@@ -3397,7 +3398,7 @@ Sermão ministrado na Igreja Batista Livre Nova Vida em 02/04/2023.
       <guid isPermaLink="false">268b4ea9-7b4d-4220-ad28-d0b9590bcf44</guid>
       <dc:creator>IBL Nova Vida</dc:creator>
       <pubDate>Mon, 05 Dec 2022 17:05:22 GMT</pubDate>
-      <enclosure url="https://archive.org/download/iblnv-20221205-tempo-do-advento-o-rei-pr-jonas-barbosa-268b4ea9/iblnv-20221205-tempo-do-advento-o-rei-pr-jonas-barbosa-268b4ea9.mp3" length="68932339" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=db4a64bc-3e4c-5432-9707-133dde134a40/archive.org/download/iblnv-20221205-tempo-do-advento-o-rei-pr-jonas-barbosa-268b4ea9/iblnv-20221205-tempo-do-advento-o-rei-pr-jonas-barbosa-268b4ea9.mp3" length="68932339" type="audio/mpeg" />
       <itunes:summary>&lt;p&gt;Tempo do Advento - O Rei | Sermão ministrado na Igreja Batista Livre Nova Vida em 04/12/2022.&lt;/p&gt;
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
