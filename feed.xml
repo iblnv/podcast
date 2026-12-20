@@ -6,7 +6,7 @@
     <description>Igreja Batista Livre Nova Vida</description>
     <link>https://iblnv.github.io/podcast/</link>
     <generator>Portal de áudio IBL Nova Vida</generator>
-    <lastBuildDate>Sun, 13 Dec 2026 21:27:03 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 10:36:03 GMT</lastBuildDate>
     <author>IBL Nova Vida</author>
     <copyright>IBL Nova Vida</copyright>
     <language>pt</language>
@@ -20,6 +20,22 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Religion &amp; Spirituality" />
     <itunes:image href="https://iblnv.github.io/podcast/capa.jpg" />
+    <item>
+      <title>O Reino | por Pr Jonas P. Barbosa</title>
+      <description>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 13/12/2026&lt;/p&gt;
+</description>
+      <link>https://archive.org/details/iblnv-20261214-o-reino-por-pr-jonas-p-barbosa-0b72ff7b</link>
+      <guid isPermaLink="false">0b72ff7b-717b-40ef-b743-ff2c62476862</guid>
+      <dc:creator>IBL Nova Vida</dc:creator>
+      <pubDate>Mon, 14 Dec 2026 11:42:03 GMT</pubDate>
+      <enclosure url="https://archive.org/download/iblnv-20261214-o-reino-por-pr-jonas-p-barbosa-0b72ff7b/iblnv-20261214-o-reino-por-pr-jonas-p-barbosa-0b72ff7b.mp3" length="44683947" type="audio/mpeg" />
+      <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 13/12/2026&lt;/p&gt;
+</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:46:32</itunes:duration>
+      <itunes:image href="https://archive.org/download/iblnv-20261214-o-reino-por-pr-jonas-p-barbosa-0b72ff7b/capa.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>O Rei | por Pb Mauro Oliveira</title>
       <description>&lt;p&gt;Sermão ministrado na Igreja Batista Livre Vida Nova em 06/12/2026&lt;/p&gt;
